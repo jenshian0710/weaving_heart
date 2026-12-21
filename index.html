@@ -1,0 +1,2751 @@
+<!DOCTYPE html>
+<!-- saved from url=(0043)file:///C:/Users/Jenshian/Downloads/12.html -->
+<html lang="zh-Hant"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>百變織心工坊 — 12款刀模精簡版</title>
+  <script src="./百變織心工坊 — 12款刀模精簡版_files/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./百變織心工坊 — 12款刀模精簡版_files/css2" rel="stylesheet">
+  <style>
+    :root {
+      --font-ui: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    }
+    body {
+      font-family: var(--font-ui);
+      background-color: #f1f5f9;
+      color: #0f172a;
+    }
+    .canvas-grid {
+      background-color: #ffffff;
+      background-image:
+        radial-gradient(#cbd5e1 1px, transparent 1px),
+        linear-gradient(to right, rgba(226, 232, 240, 0.45) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(226, 232, 240, 0.45) 1px, transparent 1px);
+      background-size: 16px 16px, 80px 80px, 80px 80px;
+    }
+    input[type="range"] {
+      accent-color: #e11d48;
+    }
+    .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    .handle-grab { cursor: grab; transition: transform 0.12s ease; transform-box: fill-box; transform-origin: center; }
+    .handle-grab:hover { transform: scale(1.22); }
+    .handle-grab:active { cursor: grabbing; }
+
+    @keyframes pulseRing {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.35); opacity: 0.45; }
+    }
+    .intersect-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 1s ease-in-out infinite;
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 1; stroke-width: 3.4; }
+      50% { opacity: 0.4; stroke-width: 1.8; }
+    }
+    .confirm-pulse {
+      animation: glowPulse 0.85s ease-in-out infinite;
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .toast-anim { animation: fadeSlideUp 0.2s ease-out forwards; }
+
+    @media print {
+      @page { size: A4 portrait; margin: 8mm; }
+      body * { visibility: hidden; }
+      #printArea, #printArea * { visibility: visible; }
+      #printArea {
+        position: fixed; inset: 0; background: #fff !important;
+        padding: 0 !important; margin: 0 !important; display: block !important;
+      }
+      #printArea svg { max-height: none !important; width: auto !important; height: auto !important; }
+      .no-print { display: none !important; }
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.right-5{right:1.25rem}.top-0{top:0px}.z-30{z-index:30}.z-50{z-index:50}.col-span-2{grid-column:span 2 / span 2}.mx-1{margin-left:0.25rem;margin-right:0.25rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1\.5{margin-bottom:0.375rem}.mr-0\.5{margin-right:0.125rem}.mr-1{margin-right:0.25rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[340\/320\]{aspect-ratio:340/320}.aspect-square{aspect-ratio:1 / 1}.h-0\.5{height:0.125rem}.h-1\.5{height:0.375rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-9{height:2.25rem}.h-full{height:100%}.min-h-\[340px\]{min-height:340px}.min-h-screen{min-height:100vh}.w-1\/2{width:50%}.w-2\.5{width:0.625rem}.w-3{width:0.75rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0px}.min-w-\[92px\]{min-width:92px}.max-w-\[1840px\]{max-width:1840px}.max-w-\[360px\]{max-width:360px}.max-w-\[380px\]{max-width:380px}.max-w-\[500px\]{max-width:500px}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-6{grid-template-columns:repeat(6, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-visible{overflow:visible}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-200\/80{border-color:rgb(253 230 138 / 0.8)}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-cyan-200{--tw-border-opacity:1;border-color:rgb(165 243 252 / var(--tw-border-opacity, 1))}.border-cyan-600{--tw-border-opacity:1;border-color:rgb(8 145 178 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-emerald-200\/70{border-color:rgb(167 243 208 / 0.7)}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254 / var(--tw-border-opacity, 1))}.border-pink-200{--tw-border-opacity:1;border-color:rgb(251 207 232 / var(--tw-border-opacity, 1))}.border-purple-200{--tw-border-opacity:1;border-color:rgb(233 213 255 / var(--tw-border-opacity, 1))}.border-red-200{--tw-border-opacity:1;border-color:rgb(254 202 202 / var(--tw-border-opacity, 1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-rose-600{--tw-border-opacity:1;border-color:rgb(225 29 72 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/70{border-color:rgb(226 232 240 / 0.7)}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.bg-\[\#15803d\]{--tw-bg-opacity:1;background-color:rgb(21 128 61 / var(--tw-bg-opacity, 1))}.bg-\[\#2563eb\]{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-\[\#7c3aed\]{--tw-bg-opacity:1;background-color:rgb(124 58 237 / var(--tw-bg-opacity, 1))}.bg-\[\#dc2626\]{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-\[\#dcfce7\]{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-\[\#f472b6\]{--tw-bg-opacity:1;background-color:rgb(244 114 182 / var(--tw-bg-opacity, 1))}.bg-\[\#f8fafc\]{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-\[\#facc15\]{--tw-bg-opacity:1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}.bg-\[\#faf8f5\]{--tw-bg-opacity:1;background-color:rgb(250 248 245 / var(--tw-bg-opacity, 1))}.bg-\[\#fef08a\]{--tw-bg-opacity:1;background-color:rgb(254 240 138 / var(--tw-bg-opacity, 1))}.bg-\[\#fef3c7\]{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-200{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-50\/50{background-color:rgb(255 251 235 / 0.5)}.bg-amber-50\/60{background-color:rgb(255 251 235 / 0.6)}.bg-amber-50\/70{background-color:rgb(255 251 235 / 0.7)}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-cyan-50{--tw-bg-opacity:1;background-color:rgb(236 254 255 / var(--tw-bg-opacity, 1))}.bg-cyan-600{--tw-bg-opacity:1;background-color:rgb(8 145 178 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-50\/50{background-color:rgb(236 253 245 / 0.5)}.bg-emerald-50\/70{background-color:rgb(236 253 245 / 0.7)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-50\/50{background-color:rgb(238 242 255 / 0.5)}.bg-pink-50{--tw-bg-opacity:1;background-color:rgb(253 242 248 / var(--tw-bg-opacity, 1))}.bg-pink-50\/50{background-color:rgb(253 242 248 / 0.5)}.bg-pink-50\/60{background-color:rgb(253 242 248 / 0.6)}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255 / var(--tw-bg-opacity, 1))}.bg-purple-50\/50{background-color:rgb(250 245 255 / 0.5)}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-red-50\/50{background-color:rgb(254 242 242 / 0.5)}.bg-rose-100{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-50\/50{background-color:rgb(255 241 242 / 0.5)}.bg-rose-50\/60{background-color:rgb(255 241 242 / 0.6)}.bg-rose-50\/80{background-color:rgb(255 241 242 / 0.8)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-sky-50\/50{background-color:rgb(240 249 255 / 0.5)}.bg-sky-50\/60{background-color:rgb(240 249 255 / 0.6)}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-50\/75{background-color:rgb(248 250 252 / 0.75)}.bg-slate-50\/80{background-color:rgb(248 250 252 / 0.8)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/50{background-color:rgb(15 23 42 / 0.5)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-emerald-600{--tw-gradient-from:#059669 var(--tw-gradient-from-position);--tw-gradient-to:rgb(5 150 105 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-slate-50{--tw-gradient-from:#f8fafc var(--tw-gradient-from-position);--tw-gradient-to:rgb(248 250 252 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-emerald-50\/40{--tw-gradient-to:rgb(236 253 245 / 0.4) var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.pr-1{padding-right:0.25rem}.pt-0\.5{padding-top:0.125rem}.pt-1{padding-top:0.25rem}.pt-1\.5{padding-top:0.375rem}.pt-2{padding-top:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-cyan-800{--tw-text-opacity:1;color:rgb(21 94 117 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-indigo-800{--tw-text-opacity:1;color:rgb(55 48 163 / var(--tw-text-opacity, 1))}.text-pink-800{--tw-text-opacity:1;color:rgb(157 23 77 / var(--tw-text-opacity, 1))}.text-purple-800{--tw-text-opacity:1;color:rgb(107 33 168 / var(--tw-text-opacity, 1))}.text-red-800{--tw-text-opacity:1;color:rgb(153 27 27 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.accent-amber-600{accent-color:#d97706}.accent-blue-600{accent-color:#2563eb}.accent-rose-600{accent-color:#e11d48}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-rose-600{--tw-ring-opacity:1;--tw-ring-color:rgb(225 29 72 / var(--tw-ring-opacity, 1))}.ring-slate-900{--tw-ring-opacity:1;--tw-ring-color:rgb(15 23 42 / var(--tw-ring-opacity, 1))}.ring-offset-1{--tw-ring-offset-width:1px}.drop-shadow-sm{--tw-drop-shadow:drop-shadow(0 1px 1px rgb(0 0 0 / 0.05));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:border-rose-400:hover{--tw-border-opacity:1;border-color:rgb(251 113 133 / var(--tw-border-opacity, 1))}.hover\:border-rose-500:hover{--tw-border-opacity:1;border-color:rgb(244 63 94 / var(--tw-border-opacity, 1))}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-600:hover{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.hover\:bg-black:hover{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.hover\:bg-cyan-100:hover{--tw-bg-opacity:1;background-color:rgb(207 250 254 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-pink-600:hover{--tw-bg-opacity:1;background-color:rgb(219 39 119 / var(--tw-bg-opacity, 1))}.hover\:bg-purple-700:hover{--tw-bg-opacity:1;background-color:rgb(126 34 206 / var(--tw-bg-opacity, 1))}.hover\:bg-red-600:hover{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-600:hover{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-600:hover{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:block{display:block}.sm\:p-4{padding:1rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:col-span-4{grid-column:span 4 / span 4}.md\:col-span-8{grid-column:span 8 / span 8}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:border-l{border-left-width:1px}.md\:border-t-0{border-top-width:0px}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:max-h-\[calc\(100vh-84px\)\]{max-height:calc(100vh - 84px)}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:overflow-y-auto{overflow-y:auto}}@media (min-width: 1280px){.xl\:col-span-3{grid-column:span 3 / span 3}.xl\:col-span-5{grid-column:span 5 / span 5}.xl\:col-span-7{grid-column:span 7 / span 7}.xl\:col-span-9{grid-column:span 9 / span 9}.xl\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.xl\:border-b-0{border-bottom-width:0px}.xl\:border-r{border-right-width:1px}}</style></head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- TOP HEADER -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm no-print">
+    <div class="max-w-[1840px] mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-2.5">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-600 to-amber-500 text-white flex items-center justify-center shadow-sm shrink-0">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <h1 class="text-base font-extrabold tracking-tight text-slate-900 truncate">百變織心工坊</h1>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">12款刀模精簡版</span>
+          </div>
+          <p class="text-[11px] text-slate-500 hidden sm:block truncate">基金會／數學會（4款）＋出版社刀模（8款）｜支援實體尺寸、圖案縮放與控制點微調</p>
+        </div>
+      </div>
+
+      <!-- Export & Project -->
+      <div class="flex flex-wrap items-center gap-1.5">
+        <button type="button" onclick="exportSVG('both')" class="inline-flex items-center gap-1 px-3 py-1.5 text-xs font-bold rounded-xl bg-rose-600 hover:bg-rose-700 text-white shadow-sm transition">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+          下載雙片雷切 SVG
+        </button>
+        <button type="button" onclick="window.print()" class="px-2.5 py-1.5 text-xs font-bold rounded-xl bg-slate-900 hover:bg-black text-white transition">A4 1:1 列印</button>
+        <button type="button" onclick="exportJSON()" class="px-2.5 py-1.5 text-xs font-semibold rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 transition">存檔</button>
+        <label class="px-2.5 py-1.5 text-xs font-semibold rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 cursor-pointer transition">
+          載入
+          <input type="file" accept=".json" class="hidden" onchange="importJSON(event)">
+        </label>
+      </div>
+    </div>
+
+    <!-- Official Die-Cut Strip (12 Models Only) -->
+    <div class="border-t border-slate-100 bg-slate-50/75">
+      <div class="max-w-[1840px] mx-auto px-4 py-1.5 flex flex-wrap items-center gap-1">
+        <span class="text-[11px] font-extrabold text-rose-700 mr-0.5">基金會/數學會刀模：</span>
+        <button type="button" data-preset="diecut_pi" onclick="applyPreset('diecut_pi')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-rose-50 text-rose-800 border border-rose-200 hover:bg-rose-600 hover:text-white transition">π</button>
+        <button type="button" data-preset="diecut_sigma" onclick="applyPreset('diecut_sigma')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-600 hover:text-white transition">Σ</button>
+        <button type="button" data-preset="diecut_clover" onclick="applyPreset('diecut_clover')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-sky-50 text-sky-800 border border-sky-200 hover:bg-sky-600 hover:text-white transition">幸運草</button>
+        <button type="button" data-preset="diecut_danish" onclick="applyPreset('diecut_danish')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-pink-50 text-pink-800 border border-pink-200 hover:bg-pink-600 hover:text-white transition ring-2 ring-slate-900 ring-offset-1">丹麥之心</button>
+
+        <span class="text-slate-300 mx-1">|</span>
+        <span class="text-[11px] font-extrabold text-indigo-700 mr-0.5">出版社刀模：</span>
+        <button type="button" data-preset="pub_heart2" onclick="applyPreset('pub_heart2')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-rose-50/80 text-rose-800 border border-rose-200 hover:bg-rose-600 hover:text-white transition">2×2愛心</button>
+        <button type="button" data-preset="pub_star2" onclick="applyPreset('pub_star2')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-purple-50 text-purple-800 border border-purple-200 hover:bg-purple-700 hover:text-white transition">2×2星星</button>
+        <button type="button" data-preset="pub_heart3" onclick="applyPreset('pub_heart3')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-indigo-50 text-indigo-800 border border-indigo-200 hover:bg-indigo-700 hover:text-white transition">3×3愛心</button>
+        <button type="button" data-preset="pub_tree3" onclick="applyPreset('pub_tree3')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-700 hover:text-white transition">3×3聖誕樹</button>
+        <button type="button" data-preset="pub_angel3" onclick="applyPreset('pub_angel3')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-sky-50 text-sky-800 border border-sky-200 hover:bg-sky-600 hover:text-white transition">3×3天使</button>
+        <button type="button" data-preset="pub_star3" onclick="applyPreset('pub_star3')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-red-50 text-red-800 border border-red-200 hover:bg-red-600 hover:text-white transition">3×3星星變形</button>
+        <button type="button" data-preset="pub_hex4" onclick="applyPreset('pub_hex4')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-600 hover:text-white transition">4×4六角星</button>
+        <button type="button" data-preset="pub_nine4" onclick="applyPreset('pub_nine4')" class="preset-top-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-pink-50 text-pink-800 border border-pink-200 hover:bg-pink-600 hover:text-white transition">4×4九心</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE -->
+  <main class="flex-1 max-w-[1840px] w-full mx-auto p-3 sm:p-4 grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+
+    <!-- LEFT CONTROL PANEL -->
+    <aside class="lg:col-span-4 xl:col-span-3 space-y-3.5 lg:max-h-[calc(100vh-84px)] lg:overflow-y-auto custom-scroll pr-1 no-print">
+
+      <!-- 1. Official 12 Die-Cut Selector & Scale -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-3.5 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <h2 class="text-xs font-extrabold text-slate-800 flex items-center gap-1.5">
+            <span class="w-5 h-5 rounded-md bg-rose-50 text-rose-600 flex items-center justify-center text-[11px]">1</span>
+            選擇刀模（共 12 款）
+          </h2>
+          <span id="sidebarGridBadge" class="text-[10px] font-mono font-bold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">3×3</span>
+        </div>
+
+        <div class="space-y-1.5">
+          <div class="text-[11px] font-extrabold text-rose-700">基金會／數學會刀模（4款）：</div>
+          <div class="grid grid-cols-2 gap-1.5">
+            <button type="button" data-preset-card="diecut_pi" onclick="applyPreset('diecut_pi')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-rose-200 bg-rose-50/60 hover:bg-rose-600 hover:text-white transition text-left">π 基金會/數學會</button>
+            <button type="button" data-preset-card="diecut_sigma" onclick="applyPreset('diecut_sigma')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-amber-200 bg-amber-50/60 hover:bg-amber-600 hover:text-white transition text-left">Σ 基金會/數學會</button>
+            <button type="button" data-preset-card="diecut_clover" onclick="applyPreset('diecut_clover')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-sky-200 bg-sky-50/60 hover:bg-sky-600 hover:text-white transition text-left">🍀 幸運草 (4×4)</button>
+            <button type="button" data-preset-card="diecut_danish" onclick="applyPreset('diecut_danish')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-pink-200 bg-pink-50/60 hover:bg-pink-600 hover:text-white transition text-left ring-2 ring-rose-600">❤️ 丹麥之心</button>
+          </div>
+        </div>
+
+        <div class="space-y-1.5 pt-1.5 border-t border-slate-100">
+          <div class="text-[11px] font-extrabold text-indigo-700">出版社刀模（8款）：</div>
+          <div class="grid grid-cols-2 gap-1.5">
+            <button type="button" data-preset-card="pub_heart2" onclick="applyPreset('pub_heart2')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-rose-200 bg-rose-50/50 hover:bg-rose-600 hover:text-white transition text-left">❤️ 2×2 愛心</button>
+            <button type="button" data-preset-card="pub_star2" onclick="applyPreset('pub_star2')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-purple-200 bg-purple-50/50 hover:bg-purple-700 hover:text-white transition text-left">⭐ 2×2 星星</button>
+            <button type="button" data-preset-card="pub_heart3" onclick="applyPreset('pub_heart3')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-indigo-200 bg-indigo-50/50 hover:bg-indigo-700 hover:text-white transition text-left">💙 3×3 愛心</button>
+            <button type="button" data-preset-card="pub_tree3" onclick="applyPreset('pub_tree3')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-emerald-200 bg-emerald-50/50 hover:bg-emerald-700 hover:text-white transition text-left">🌲 3×3 聖誕樹</button>
+            <button type="button" data-preset-card="pub_angel3" onclick="applyPreset('pub_angel3')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-sky-200 bg-sky-50/50 hover:bg-sky-600 hover:text-white transition text-left">👼 3×3 天使</button>
+            <button type="button" data-preset-card="pub_star3" onclick="applyPreset('pub_star3')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-red-200 bg-red-50/50 hover:bg-red-600 hover:text-white transition text-left">🌟 3×3 星星變形</button>
+            <button type="button" data-preset-card="pub_hex4" onclick="applyPreset('pub_hex4')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-amber-200 bg-amber-50/50 hover:bg-amber-600 hover:text-white transition text-left">✡️ 4×4 六角星</button>
+            <button type="button" data-preset-card="pub_nine4" onclick="applyPreset('pub_nine4')" class="preset-card-btn py-1.5 px-2 text-[11px] font-bold rounded-xl border border-pink-200 bg-pink-50/50 hover:bg-pink-600 hover:text-white transition text-left">💕 4×4 九心</button>
+          </div>
+        </div>
+
+        <!-- Pattern Scale (Works for ALL 12 Die-Cuts) -->
+        <div class="pt-2 border-t border-slate-100 space-y-1">
+          <div class="flex justify-between items-center text-[11px]">
+            <span class="font-bold text-slate-700">圖案整體縮放</span>
+            <span id="valScale" class="font-mono font-extrabold text-rose-600">100%</span>
+          </div>
+          <input id="sliderScale" type="range" min="75" max="120" value="100" class="w-full h-1.5 bg-slate-200 rounded-lg" oninput="onScaleChange()">
+        </div>
+      </section>
+
+      <!-- 2. Layer Mode & Palette -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-3.5 space-y-2.5">
+        <h2 class="text-xs font-extrabold text-slate-800 flex items-center gap-1.5">
+          <span class="w-5 h-5 rounded-md bg-rose-50 text-rose-600 flex items-center justify-center text-[11px]">2</span>
+          展開結構與配色
+        </h2>
+
+        <div class="grid grid-cols-2 gap-1.5">
+          <button type="button" id="btnStructSingle" onclick="setStructMode('single')" class="py-1.5 px-2 text-xs font-bold rounded-xl border border-slate-200 bg-white text-slate-700 hover:border-rose-400 transition">單層展開</button>
+          <button type="button" id="btnStructSame" onclick="setStructMode('double-same')" class="py-1.5 px-2 text-xs font-bold rounded-xl border border-rose-600 bg-rose-600 text-white shadow-sm transition">雙層對摺</button>
+        </div>
+
+        <div class="flex items-center justify-between gap-2 pt-0.5">
+          <div class="flex items-center gap-2">
+            <label class="flex items-center gap-1 text-xs font-semibold cursor-pointer">
+              <input id="colorA" type="color" value="#eb8ba1" class="w-6 h-6 rounded border border-slate-300 cursor-pointer" oninput="onGlobalChange()">
+              <span>紙片 1</span>
+            </label>
+            <label class="flex items-center gap-1 text-xs font-semibold cursor-pointer">
+              <input id="colorB" type="color" value="#f2eee5" class="w-6 h-6 rounded border border-slate-300 cursor-pointer" oninput="onGlobalChange()">
+              <span>紙片 2</span>
+            </label>
+          </div>
+          <button type="button" onclick="toggleSwapOrder()" class="px-2 py-1 text-[11px] font-bold rounded-lg bg-slate-100 hover:bg-rose-600 hover:text-white transition">
+            ⇄ 反轉外層顏色
+          </button>
+        </div>
+
+        <!-- Preset Palettes -->
+        <div class="flex items-center gap-1.5 pt-0.5">
+          <span class="text-[10px] font-semibold text-slate-400">配色：</span>
+          <button type="button" onclick="setPalette('#15803d','#facc15')" title="經典綠黃" class="flex rounded-full overflow-hidden border border-slate-300 w-6 h-4"><span class="w-1/2 bg-[#15803d]"></span><span class="w-1/2 bg-[#facc15]"></span></button>
+          <button type="button" onclick="setPalette('#dc2626','#fef3c7')" title="喜慶紅金" class="flex rounded-full overflow-hidden border border-slate-300 w-6 h-4"><span class="w-1/2 bg-[#dc2626]"></span><span class="w-1/2 bg-[#fef3c7]"></span></button>
+          <button type="button" onclick="setPalette('#f472b6','#fef08a')" title="粉黃愛心" class="flex rounded-full overflow-hidden border border-slate-300 w-6 h-4"><span class="w-1/2 bg-[#f472b6]"></span><span class="w-1/2 bg-[#fef08a]"></span></button>
+          <button type="button" onclick="setPalette('#2563eb','#f8fafc')" title="丹麥藍白" class="flex rounded-full overflow-hidden border border-slate-300 w-6 h-4"><span class="w-1/2 bg-[#2563eb]"></span><span class="w-1/2 bg-[#f8fafc]"></span></button>
+          <button type="button" onclick="setPalette('#7c3aed','#dcfce7')" title="紫綠星辰" class="flex rounded-full overflow-hidden border border-slate-300 w-6 h-4"><span class="w-1/2 bg-[#7c3aed]"></span><span class="w-1/2 bg-[#dcfce7]"></span></button>
+        </div>
+      </section>
+
+      <!-- 3. Physical Size, Cut-Line Overshoot & AutoLaser -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-3.5 space-y-2.5">
+        <h2 class="text-xs font-extrabold text-slate-800 flex items-center gap-1.5">
+          <span class="w-5 h-5 rounded-md bg-slate-100 text-slate-700 flex items-center justify-center text-[11px]">3</span>
+          實體尺寸、紙厚延伸與雷切設定
+        </h2>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <div class="flex justify-between text-[10px]"><span>重疊邊長 S</span><span id="valSizeMM" class="font-mono font-bold text-rose-600">80 mm</span></div>
+            <input id="sliderSizeMM" type="range" min="40" max="200" step="5" value="80" class="w-full h-1.5 bg-slate-200 rounded-lg" oninput="onGlobalChange()">
+          </div>
+          <div>
+            <div class="flex justify-between text-[10px]"><span>對摺緩衝</span><span id="valFoldBuf" class="font-mono font-bold text-blue-600">8%</span></div>
+            <input id="sliderFoldBuf" type="range" min="4" max="12" step="1" value="8" class="w-full h-1.5 bg-slate-200 rounded-lg" oninput="onGlobalChange()">
+          </div>
+        </div>
+
+        <!-- Cut-line Overshoot into Semicircle (Paper Thickness Allowance) -->
+        <div class="bg-amber-50/70 border border-amber-200/80 rounded-xl p-2.5 space-y-1.5">
+          <div class="flex justify-between items-center text-[11px]">
+            <span class="font-bold text-amber-950">✂️ 剪線延伸（紙厚預留）</span>
+            <span id="valOvershootMM" class="font-mono font-extrabold text-rose-600">2.0 mm</span>
+          </div>
+          <input id="sliderOvershootMM" type="range" min="0" max="6" step="0.5" value="2.0" class="w-full h-1.5 bg-amber-200 rounded-lg" oninput="onGlobalChange()">
+          <div class="flex items-center justify-between gap-1">
+            <button type="button" onclick="setOvershootMM(0)" class="flex-1 py-0.5 text-[10px] font-bold rounded-md bg-white border border-amber-200 text-slate-600 hover:bg-amber-100 transition">0 mm (貼齊)</button>
+            <button type="button" onclick="setOvershootMM(2)" class="flex-1 py-0.5 text-[10px] font-bold rounded-md bg-white border border-amber-300 text-amber-900 hover:bg-amber-100 transition">2.0 mm (預設)</button>
+            <button type="button" onclick="setOvershootMM(3.5)" class="flex-1 py-0.5 text-[10px] font-bold rounded-md bg-white border border-amber-200 text-slate-600 hover:bg-amber-100 transition">3.5 mm (厚紙)</button>
+          </div>
+        </div>
+
+        <div id="physicalSummary" class="text-[11px] font-mono bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1.5 text-slate-600">雙層展開寬 240 × 高 80 mm</div>
+        <label class="flex items-center justify-between text-[11px] font-semibold text-slate-700 cursor-pointer select-none">
+          <span>列印線折入內側（自動鏡像輸出）</span>
+          <input id="chkMirrorPrint" type="checkbox" class="w-4 h-4 accent-blue-600 rounded" onchange="onGlobalChange()">
+        </label>
+        <label class="flex items-center justify-between text-[11px] font-semibold text-slate-700 cursor-pointer select-none">
+          <span>AutoLaser 0.1mm 分色刀模匯出</span>
+          <input id="chkAutoLaser" type="checkbox" checked="" class="w-4 h-4 accent-rose-600 rounded" onchange="onGlobalChange()">
+        </label>
+      </section>
+    </aside>
+
+    <!-- RIGHT WORKSPACE (3 SECTIONS) -->
+    <div class="lg:col-span-8 xl:col-span-9 space-y-4 min-w-0">
+
+      <!-- ================================================================= -->
+      <!-- SECTION 1: 6-STAGE PEDAGOGICAL TEACHING ANIMATION THEATER         -->
+      <!-- ================================================================= -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden no-print">
+        <div class="px-4 py-2.5 border-b border-slate-200 bg-gradient-to-r from-slate-50 to-emerald-50/40 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="w-6 h-6 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-xs font-black shrink-0">▶</span>
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <h2 class="text-sm font-extrabold text-slate-900">紙編愛心成品預覽 ＆ 六階段分步教學動畫劇場</h2>
+                <span id="activePresetBadge" class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-rose-100 text-rose-800 border border-rose-200">基金會/數學會刀模_丹麥之心</span>
+              </div>
+              <p class="text-[11px] text-slate-500 truncate">① 紙片A外框 → ② 底邊往半圓切線 → ③ 紙片B外框 → ④ 底邊往半圓切線 → ⑤ 確認輪廓 → ⑥ 由最上方第1格逐格著色</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <label class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 cursor-pointer select-none bg-white border border-slate-200 px-2.5 py-1 rounded-lg">
+              <input id="chkShowCutOverlay" type="checkbox" checked="" class="w-3.5 h-3.5 accent-rose-600" onchange="renderTheater()">
+              顯示紅藍刀線
+            </label>
+            <label class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 cursor-pointer select-none bg-white border border-slate-200 px-2.5 py-1 rounded-lg">
+              <input id="chkShowWeaveNums" type="checkbox" checked="" class="w-3.5 h-3.5 accent-amber-600" onchange="renderTheater()">
+              顯示編織序號
+            </label>
+            <button type="button" onclick="downloadTheaterPNG()" class="px-2.5 py-1 text-xs font-bold rounded-lg bg-slate-900 hover:bg-black text-white transition">
+              ⬇ 下載 PNG
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 xl:grid-cols-12">
+          <!-- Animation SVG Stage -->
+          <div class="xl:col-span-7 bg-[#faf8f5] p-4 flex flex-col items-center justify-center border-b xl:border-b-0 xl:border-r border-slate-200">
+            <div id="theaterSvgWrap" class="w-full max-w-[380px] aspect-[340/320] flex items-center justify-center"><svg id="theaterSvg" viewBox="0 0 340 320" class="w-full h-full drop-shadow-sm" xmlns="http://www.w3.org/2000/svg">
+        <defs></defs>
+        <path d="M 65.35 178.65 A 74.00 74.00 0 0 1 170.00 74.00 Z" fill="#eb8ba1" opacity="1" stroke="rgba(0,0,0,0.12)" stroke-width="0.7"></path><path d="M 170.00 74.00 A 74.00 74.00 0 0 1 274.65 178.65 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.12)" stroke-width="0.7"></path><path d="M170.00,74.00 L198.26,102.26 L170.00,130.51 L141.74,102.26 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M141.74,102.26 L93.60,150.40 L121.86,178.65 L121.86,178.65 L119.32,175.81 L117.11,172.69 L115.26,169.35 L113.80,165.82 L112.74,162.16 L112.10,158.39 L111.89,154.58 L112.10,150.77 L112.74,147.01 L113.80,143.34 L115.26,139.81 L117.11,136.47 L119.32,133.36 L121.86,130.51 L124.71,127.97 L127.82,125.76 L131.16,123.91 L134.69,122.45 L138.36,121.40 L142.12,120.76 L145.93,120.54 L149.74,120.76 L153.50,121.40 L157.17,122.45 L160.70,123.91 L164.04,125.76 L167.15,127.97 L170.00,130.51 Z" fill="#eb8ba1" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M198.26,102.26 L246.40,150.40 L218.14,178.65 L218.14,178.65 L220.68,175.81 L222.89,172.69 L224.74,169.35 L226.20,165.82 L227.26,162.16 L227.90,158.39 L228.11,154.58 L227.90,150.77 L227.26,147.01 L226.20,143.34 L224.74,139.81 L222.89,136.47 L220.68,133.36 L218.14,130.51 L215.29,127.97 L212.18,125.76 L208.84,123.91 L205.31,122.45 L201.64,121.40 L197.88,120.76 L194.07,120.54 L190.26,120.76 L186.50,121.40 L182.83,122.45 L179.30,123.91 L175.96,125.76 L172.85,127.97 L170.00,130.51 Z" fill="#eb8ba1" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M170.00,130.51 L167.15,127.97 L164.04,125.76 L160.70,123.91 L157.17,122.45 L153.50,121.40 L149.74,120.76 L145.93,120.54 L142.12,120.76 L138.36,121.40 L134.69,122.45 L131.16,123.91 L127.82,125.76 L124.71,127.97 L121.86,130.51 L119.32,133.36 L117.11,136.47 L115.26,139.81 L113.80,143.34 L112.74,147.01 L112.10,150.77 L111.89,154.58 L112.10,158.39 L112.74,162.16 L113.80,165.82 L115.26,169.35 L117.11,172.69 L119.32,175.81 L121.86,178.65 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M170.00,130.51 L186.05,146.56 L170.00,162.61 L153.95,146.56 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M170.00,130.51 L172.85,127.97 L175.96,125.76 L179.30,123.91 L182.83,122.45 L186.50,121.40 L190.26,120.76 L194.07,120.54 L197.88,120.76 L201.64,121.40 L205.31,122.45 L208.84,123.91 L212.18,125.76 L215.29,127.97 L218.14,130.51 L220.68,133.36 L222.89,136.47 L224.74,139.81 L226.20,143.34 L227.26,147.01 L227.90,150.77 L228.11,154.58 L227.90,158.39 L227.26,162.16 L226.20,165.82 L224.74,169.35 L222.89,172.69 L220.68,175.81 L218.14,178.65 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M153.95,146.56 L170.00,162.61 L153.95,178.65 L137.91,162.61 Z" fill="#eb8ba1" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M186.05,146.56 L202.09,162.61 L186.05,178.65 L170.00,162.61 Z" fill="#eb8ba1" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M93.60,150.40 L121.86,178.65 L93.60,206.91 L65.35,178.65 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M137.91,162.61 L153.95,178.65 L137.91,194.70 L121.86,178.65 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M170.00,162.61 L186.05,178.65 L170.00,194.70 L153.95,178.65 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M202.09,162.61 L218.14,178.65 L202.09,194.70 L186.05,178.65 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M246.40,150.40 L274.65,178.65 L246.40,206.91 L218.14,178.65 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M121.86,178.65 L137.91,194.70 L109.65,222.95 L93.60,206.91 Z" fill="#eb8ba1" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M153.95,178.65 L170.00,194.70 L153.95,210.75 L137.91,194.70 Z" fill="#eb8ba1" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M186.05,178.65 L202.09,194.70 L186.05,210.75 L170.00,194.70 Z" fill="#eb8ba1" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M218.14,178.65 L246.40,206.91 L230.35,222.95 L202.09,194.70 Z" fill="#eb8ba1" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M137.91,194.70 L153.95,210.75 L125.70,239.00 L109.65,222.95 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M170.00,194.70 L186.05,210.75 L170.00,226.79 L153.95,210.75 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M202.09,194.70 L230.35,222.95 L214.30,239.00 L186.05,210.75 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M153.95,210.75 L170.00,226.79 L141.74,255.05 L125.70,239.00 Z" fill="#eb8ba1" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M186.05,210.75 L214.30,239.00 L198.26,255.05 L170.00,226.79 Z" fill="#eb8ba1" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path><path d="M170.00,226.79 L198.26,255.05 L170.00,283.30 L141.74,255.05 Z" fill="#f2eee5" opacity="1" stroke="rgba(0,0,0,0.06)" stroke-width="0.4"></path>
+        <path d="M 170.00 74.00 L 274.65 178.65 L 170.00 283.30 L 65.35 178.65 A 74.00 74.00 0 0 1 170.00 74.00" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="676.48" stroke-dashoffset="0.00" opacity="1"></path><path d="M218.14,178.65 L220.68,175.81 L222.89,172.69 L224.74,169.35 L226.20,165.82 L227.26,162.16 L227.90,158.39 L228.11,154.58 L227.90,150.77 L227.26,147.01 L226.20,143.34 L224.74,139.81 L222.89,136.47 L220.68,133.36 L218.14,130.51 L215.29,127.97 L212.18,125.76 L208.84,123.91 L205.31,122.45 L201.64,121.40 L197.88,120.76 L194.07,120.54 L190.26,120.76 L186.50,121.40 L182.83,122.45 L179.30,123.91 L175.96,125.76 L172.85,127.97 L170.00,130.51 L141.74,102.26 L139.13,99.64" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="150.54" stroke-dashoffset="0.00" opacity="1"></path><path d="M246.40,206.91 L186.05,146.56" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="85.35" stroke-dashoffset="0.00" opacity="1"></path><path d="M230.35,222.95 L153.95,146.56" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="108.04" stroke-dashoffset="0.00" opacity="1"></path><path d="M214.30,239.00 L137.91,162.61" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="108.04" stroke-dashoffset="0.00" opacity="1"></path><path d="M198.26,255.05 L93.60,150.40 L90.99,147.78" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="151.70" stroke-dashoffset="0.00" opacity="1"></path><path d="M 170.00 74.00 A 74.00 74.00 0 0 1 274.65 178.65 L 170.00 283.30 L 65.35 178.65 L 170.00 74.00" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="676.48" stroke-dashoffset="0.00" opacity="1"></path><path d="M121.86,178.65 L119.32,175.81 L117.11,172.69 L115.26,169.35 L113.80,165.82 L112.74,162.16 L112.10,158.39 L111.89,154.58 L112.10,150.77 L112.74,147.01 L113.80,143.34 L115.26,139.81 L117.11,136.47 L119.32,133.36 L121.86,130.51 L124.71,127.97 L127.82,125.76 L131.16,123.91 L134.69,122.45 L138.36,121.40 L142.12,120.76 L145.93,120.54 L149.74,120.76 L153.50,121.40 L157.17,122.45 L160.70,123.91 L164.04,125.76 L167.15,127.97 L170.00,130.51 L198.26,102.26 L200.87,99.64" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="150.54" stroke-dashoffset="0.00" opacity="1"></path><path d="M93.60,206.91 L153.95,146.56" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="85.35" stroke-dashoffset="0.00" opacity="1"></path><path d="M109.65,222.95 L186.05,146.56" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="108.04" stroke-dashoffset="0.00" opacity="1"></path><path d="M125.70,239.00 L202.09,162.61" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="108.04" stroke-dashoffset="0.00" opacity="1"></path><path d="M141.74,255.05 L246.40,150.40 L249.01,147.78" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="151.70" stroke-dashoffset="0.00" opacity="1"></path>
+        
+        
+        <g pointer-events="none"><circle cx="170.0" cy="102.3" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="170.0" y="105.5" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">1</text></g><g pointer-events="none"><circle cx="130.0" cy="140.2" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="130.0" y="143.4" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">2</text></g><g pointer-events="none"><circle cx="210.0" cy="140.2" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="210.0" y="143.4" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">3</text></g><g pointer-events="none"><circle cx="131.2" cy="139.8" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="131.2" y="143.0" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">4</text></g><g pointer-events="none"><circle cx="170.0" cy="146.6" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="170.0" y="149.8" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">5</text></g><g pointer-events="none"><circle cx="208.8" cy="139.8" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="208.8" y="143.0" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">6</text></g><g pointer-events="none"><circle cx="154.0" cy="162.6" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="154.0" y="165.8" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">7</text></g><g pointer-events="none"><circle cx="186.0" cy="162.6" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="186.0" y="165.8" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">8</text></g><g pointer-events="none"><circle cx="93.6" cy="178.7" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="93.6" y="181.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">9</text></g><g pointer-events="none"><circle cx="137.9" cy="178.7" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="137.9" y="181.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">10</text></g><g pointer-events="none"><circle cx="170.0" cy="178.7" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="170.0" y="181.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">11</text></g><g pointer-events="none"><circle cx="202.1" cy="178.7" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="202.1" y="181.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">12</text></g><g pointer-events="none"><circle cx="246.4" cy="178.7" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="246.4" y="181.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">13</text></g><g pointer-events="none"><circle cx="115.8" cy="200.8" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="115.8" y="204.0" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">14</text></g><g pointer-events="none"><circle cx="154.0" cy="194.7" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="154.0" y="197.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">15</text></g><g pointer-events="none"><circle cx="186.0" cy="194.7" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="186.0" y="197.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">16</text></g><g pointer-events="none"><circle cx="224.2" cy="200.8" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="224.2" y="204.0" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">17</text></g><g pointer-events="none"><circle cx="131.8" cy="216.8" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="131.8" y="220.0" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">18</text></g><g pointer-events="none"><circle cx="170.0" cy="210.7" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="170.0" y="213.9" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">19</text></g><g pointer-events="none"><circle cx="208.2" cy="216.8" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="208.2" y="220.0" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">20</text></g><g pointer-events="none"><circle cx="147.8" cy="232.9" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="147.8" y="236.1" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">21</text></g><g pointer-events="none"><circle cx="192.2" cy="232.9" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="192.2" y="236.1" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">22</text></g><g pointer-events="none"><circle cx="170.0" cy="255.0" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"></circle><text x="170.0" y="258.2" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">23</text></g>
+      </svg></div>
+            <div id="theaterCaption" class="mt-2 w-full max-w-[500px] text-center px-3.5 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold shadow-sm">⑥ 真實編織順序（由上往下）：第 1 格（最上方）至第 23 格（最下方）著色完成 ✓</div>
+          </div>
+
+          <!-- Animation Control Deck -->
+          <div class="xl:col-span-5 p-4 flex flex-col justify-between gap-3 bg-white">
+            <!-- 3-Way Real Weaving Coloring Order -->
+            <div class="space-y-1.5">
+              <div class="text-xs font-extrabold text-slate-700">階段 ⑥ 真實編織著色順序（一律從最上方第 1 格 → 最下方最後 1 格）</div>
+              <div class="grid grid-cols-3 gap-1.5 bg-slate-100 p-1 rounded-xl">
+                <button type="button" id="btnOrderTB" onclick="setColorOrder('tb')" class="py-1.5 px-1 text-xs font-bold rounded-lg bg-white text-rose-600 shadow-sm transition">⬇️ 由上往下</button>
+                <button type="button" id="btnOrderLR" onclick="setColorOrder('lr')" class="py-1.5 px-1 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition">➡️ 由左至右</button>
+                <button type="button" id="btnOrderRL" onclick="setColorOrder('rl')" class="py-1.5 px-1 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition">⬅️ 由右至左</button>
+              </div>
+            </div>
+
+            <!-- Playback & Step Controls -->
+            <div class="space-y-2">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <button type="button" id="btnPlayPause" onclick="togglePlay()" class="flex-1 min-w-[92px] py-2 px-3 text-xs font-extrabold rounded-xl bg-rose-600 hover:bg-rose-700 text-white shadow-sm transition">▶ 播放</button>
+                <button type="button" onclick="replayTheater()" class="py-2 px-2.5 text-xs font-bold rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 transition">↺ 重播</button>
+                <button type="button" onclick="stepTheater(-1)" class="py-2 px-2.5 text-xs font-bold rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200 transition">◀ 上一步</button>
+                <button type="button" onclick="stepTheater(1)" class="py-2 px-2.5 text-xs font-bold rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200 transition">下一步 ▶</button>
+              </div>
+
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <span class="font-semibold text-slate-500">播放速度：</span>
+                <div class="inline-flex gap-1">
+                  <button type="button" data-spd="0.5" onclick="setSpeed(0.5)" class="spd-btn px-2.5 py-0.5 rounded-md font-mono font-bold border border-slate-200 bg-white text-slate-600">0.5×</button>
+                  <button type="button" data-spd="1" onclick="setSpeed(1)" class="spd-btn px-2.5 py-0.5 rounded-md font-mono font-bold border border-rose-600 bg-rose-600 text-white">1×</button>
+                  <button type="button" data-spd="2" onclick="setSpeed(2)" class="spd-btn px-2.5 py-0.5 rounded-md font-mono font-bold border border-slate-200 bg-white text-slate-600">2×</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive 0%-100% Scrubber with 6 Stage Markers -->
+            <div class="space-y-1.5">
+              <div class="flex justify-between items-center text-[11px] font-bold">
+                <span class="text-slate-600">六階段動畫時間軸</span>
+                <span id="theaterPctBadge" class="font-mono text-rose-600">100%</span>
+              </div>
+              <input id="theaterScrubber" type="range" min="0" max="100" step="0.2" value="100" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer" oninput="onScrubberInput(this.value)">
+              <div class="grid grid-cols-6 gap-1 text-[10px] font-bold text-center">
+                <button type="button" onclick="jumpPhase(6)" id="ph1" class="py-1 rounded-md border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100 transition truncate">① A外框</button>
+                <button type="button" onclick="jumpPhase(20)" id="ph2" class="py-1 rounded-md border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100 transition truncate">② A底→圓</button>
+                <button type="button" onclick="jumpPhase(34)" id="ph3" class="py-1 rounded-md border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100 transition truncate">③ B外框</button>
+                <button type="button" onclick="jumpPhase(48)" id="ph4" class="py-1 rounded-md border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100 transition truncate">④ B底→圓</button>
+                <button type="button" onclick="jumpPhase(60)" id="ph5" class="py-1 rounded-md border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100 transition truncate">⑤ 輪廓</button>
+                <button type="button" onclick="jumpPhase(82)" id="ph6" class="py-1 rounded-md border border-rose-600 bg-rose-600 text-white transition truncate">⑥ 著色</button>
+              </div>
+            </div>
+
+            <!-- Physical Orientation Note -->
+            <div class="text-[11px] text-slate-600 bg-slate-50 rounded-xl p-2.5 border border-slate-200/70 leading-relaxed">
+              編織順序永遠從最上方第 1 格開始，依序向下／向左／向右編織至最下方最後一格；剪線預設往半圓延伸 2.0 mm 以利厚紙穿插。
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- SECTION 2: UNFOLDED LASER-CUT TEMPLATE PREVIEW & INTERSECTION     -->
+      <!-- ================================================================= -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 no-print">
+          <div class="flex flex-wrap items-center gap-2">
+            <h2 class="text-sm font-bold text-slate-900">剛體展開模板預覽 ＆ 同片刀痕防交錯檢核</h2>
+            <div id="validationBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">✅ 0 處同片刀痕交錯（可安全剪裁）</div>
+            <button type="button" id="btnAutoFix" onclick="autoFixIntersections()" class="hidden inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-extrabold bg-rose-600 hover:bg-rose-700 text-white shadow-sm animate-pulse transition">
+              🛡️ 自動排除刀痕交錯
+            </button>
+          </div>
+
+          <div class="flex items-center gap-1.5">
+            <button type="button" onclick="exportSVG('A')" class="px-2.5 py-1 text-xs font-semibold rounded-lg border border-slate-300 hover:border-rose-500 hover:text-rose-600 transition">下載紙片 1 SVG</button>
+            <button type="button" onclick="exportSVG('B')" class="px-2.5 py-1 text-xs font-semibold rounded-lg border border-slate-300 hover:border-rose-500 hover:text-rose-600 transition">下載紙片 2 SVG</button>
+          </div>
+        </div>
+
+        <div id="printArea" class="grid grid-cols-1 md:grid-cols-2 gap-4 bg-[#faf8f5] p-3.5 rounded-2xl border border-slate-200/80">
+          <div class="bg-white rounded-xl border border-slate-200 p-3 flex flex-col items-center">
+            <div class="w-full flex justify-between items-center mb-1.5 no-print gap-2">
+              <span id="sheet1Title" class="text-xs font-bold text-slate-800 truncate">紙片 1（內層）— 左：正「丹麥心」／右：背「丹麥心」</span>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <span id="sheet1Status" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">0 交錯 ✓</span>
+                <span id="swatchA" class="w-4 h-4 rounded-full border border-slate-300" style="background-color: rgb(235, 139, 161);"></span>
+              </div>
+            </div>
+            <div id="svgBoxA" class="w-full flex justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="248mm" height="88mm" viewBox="-44 -4 248 88" style="width: 100%; height: auto; max-height: 210px;"><path d="M 0 0 L 160 0 A 40 40 0 0 1 160 80 L 0 80 A 40 40 0 0 1 0 0 Z" fill="none" stroke="#000000" stroke-width="0.45"></path><line x1="80" y1="0" x2="80" y2="80" stroke="#0000FF" stroke-width="0.45" stroke-dasharray="2.5,2"></line><line x1="0" y1="0" x2="0" y2="80" stroke="#cbd5e1" stroke-width="0.35" stroke-dasharray="2,2"></line><line x1="160" y1="0" x2="160" y2="80" stroke="#cbd5e1" stroke-width="0.35" stroke-dasharray="2,2"></line><path d="M-2.00,21.60 L0.00,21.60 L21.60,21.60 L21.72,19.54 L22.06,17.51 L22.63,15.52 L23.42,13.62 L24.42,11.81 L25.61,10.13 L26.99,8.59 L28.53,7.21 L30.21,6.02 L32.02,5.02 L33.92,4.23 L35.91,3.66 L37.94,3.32 L40.00,3.20 L42.06,3.32 L44.09,3.66 L46.08,4.23 L47.98,5.02 L49.79,6.02 L51.47,7.21 L53.01,8.59 L54.39,10.13 L55.58,11.81 L56.58,13.62 L57.37,15.52 L57.94,17.51 L58.28,19.54 L58.40,21.60" fill="none" stroke="#FF0000" stroke-width="0.45"></path><path d="M162.00,21.60 L160.00,21.60 L138.40,21.60 L138.28,19.54 L137.94,17.51 L137.37,15.52 L136.58,13.62 L135.58,11.81 L134.39,10.13 L133.01,8.59 L131.47,7.21 L129.79,6.02 L127.98,5.02 L126.08,4.23 L124.09,3.66 L122.06,3.32 L120.00,3.20 L117.94,3.32 L115.91,3.66 L113.92,4.23 L112.02,5.02 L110.21,6.02 L108.53,7.21 L106.99,8.59 L105.61,10.13 L104.42,11.81 L103.42,13.62 L102.63,15.52 L102.06,17.51 L101.72,19.54 L101.60,21.60" fill="none" stroke="#FF0000" stroke-width="0.45"></path><path d="M33.87,21.60 L73.60,21.60 L80.00,21.60 L86.40,21.60 L126.13,21.60" fill="none" stroke="#FF0000" stroke-width="0.45"></path><path d="M21.60,33.87 L73.60,33.87 L80.00,33.87 L86.40,33.87 L138.40,33.87" fill="none" stroke="#FF0000" stroke-width="0.45"></path><path d="M21.60,46.13 L73.60,46.13 L80.00,46.13 L86.40,46.13 L138.40,46.13" fill="none" stroke="#FF0000" stroke-width="0.45"></path><path d="M-2.00,58.40 L0.00,58.40 L73.60,58.40 L80.00,58.40 L86.40,58.40 L160.00,58.40 L162.00,58.40" fill="none" stroke="#FF0000" stroke-width="0.45"></path><text x="-19.2" y="41.5" text-anchor="middle" font-size="3.6" font-weight="bold" fill="#64748b">正面左「丹麥心」</text><text x="179.2" y="41.5" text-anchor="middle" font-size="3.6" font-weight="bold" fill="#64748b">背面右「丹麥心」</text></svg></div>
+          </div>
+          <div class="bg-white rounded-xl border border-slate-200 p-3 flex flex-col items-center">
+            <div class="w-full flex justify-between items-center mb-1.5 no-print gap-2">
+              <span id="sheet2Title" class="text-xs font-bold text-slate-800 truncate">紙片 2（外層）— 左：背「丹麥心」／右：正「丹麥心」</span>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <span id="sheet2Status" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">0 交錯 ✓</span>
+                <span id="swatchB" class="w-4 h-4 rounded-full border border-slate-300" style="background-color: rgb(242, 238, 229);"></span>
+              </div>
+            </div>
+            <div id="svgBoxB" class="w-full flex justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="248mm" height="88mm" viewBox="-44 -4 248 88" style="width: 100%; height: auto; max-height: 210px;"><path d="M 0 0 L 160 0 A 40 40 0 0 1 160 80 L 0 80 A 40 40 0 0 1 0 0 Z" fill="none" stroke="#000000" stroke-width="0.45"></path><line x1="80" y1="0" x2="80" y2="80" stroke="#0000FF" stroke-width="0.45" stroke-dasharray="2.5,2"></line><line x1="0" y1="0" x2="0" y2="80" stroke="#cbd5e1" stroke-width="0.35" stroke-dasharray="2,2"></line><line x1="160" y1="0" x2="160" y2="80" stroke="#cbd5e1" stroke-width="0.35" stroke-dasharray="2,2"></line><path d="M-2.00,21.60 L0.00,21.60 L21.60,21.60 L21.72,19.54 L22.06,17.51 L22.63,15.52 L23.42,13.62 L24.42,11.81 L25.61,10.13 L26.99,8.59 L28.53,7.21 L30.21,6.02 L32.02,5.02 L33.92,4.23 L35.91,3.66 L37.94,3.32 L40.00,3.20 L42.06,3.32 L44.09,3.66 L46.08,4.23 L47.98,5.02 L49.79,6.02 L51.47,7.21 L53.01,8.59 L54.39,10.13 L55.58,11.81 L56.58,13.62 L57.37,15.52 L57.94,17.51 L58.28,19.54 L58.40,21.60" fill="none" stroke="#FF0000" stroke-width="0.45"></path><path d="M162.00,21.60 L160.00,21.60 L138.40,21.60 L138.28,19.54 L137.94,17.51 L137.37,15.52 L136.58,13.62 L135.58,11.81 L134.39,10.13 L133.01,8.59 L131.47,7.21 L129.79,6.02 L127.98,5.02 L126.08,4.23 L124.09,3.66 L122.06,3.32 L120.00,3.20 L117.94,3.32 L115.91,3.66 L113.92,4.23 L112.02,5.02 L110.21,6.02 L108.53,7.21 L106.99,8.59 L105.61,10.13 L104.42,11.81 L103.42,13.62 L102.63,15.52 L102.06,17.51 L101.72,19.54 L101.60,21.60" fill="none" stroke="#FF0000" stroke-width="0.45"></path><path d="M33.87,21.60 L73.60,21.60 L80.00,21.60 L86.40,21.60 L126.13,21.60" fill="none" stroke="#FF0000" stroke-width="0.45"></path><path d="M21.60,33.87 L73.60,33.87 L80.00,33.87 L86.40,33.87 L138.40,33.87" fill="none" stroke="#FF0000" stroke-width="0.45"></path><path d="M21.60,46.13 L73.60,46.13 L80.00,46.13 L86.40,46.13 L138.40,46.13" fill="none" stroke="#FF0000" stroke-width="0.45"></path><path d="M-2.00,58.40 L0.00,58.40 L73.60,58.40 L80.00,58.40 L86.40,58.40 L160.00,58.40 L162.00,58.40" fill="none" stroke="#FF0000" stroke-width="0.45"></path><text x="-19.2" y="41.5" text-anchor="middle" font-size="3.6" font-weight="bold" fill="#64748b">背面左「丹麥心」</text><text x="179.2" y="41.5" text-anchor="middle" font-size="3.6" font-weight="bold" fill="#64748b">正面右「丹麥心」</text></svg></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- SECTION 3: INTERACTIVE CONTROL-POINT & SIZE EDITING CANVAS        -->
+      <!-- ================================================================= -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden no-print">
+        <div class="px-3.5 py-2.5 border-b border-slate-200 bg-slate-50/80 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <h2 class="text-xs sm:text-sm font-bold text-slate-800 mr-1">圖案大小與控制點互動微調畫布</h2>
+            <button type="button" onclick="undoEdit()" class="px-2 py-1 text-[11px] font-bold rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 transition">↶ 復原</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button type="button" onclick="centerSymmetricAnchors()" class="px-2.5 py-1 text-[11px] font-bold rounded-lg bg-cyan-50 hover:bg-cyan-100 text-cyan-800 border border-cyan-200 transition">⚖️ 置中對稱控制點</button>
+            <button type="button" id="btnSnapCenter" onclick="toggleSnapCenter()" class="px-2.5 py-1 text-[11px] font-bold rounded-lg border border-cyan-600 bg-cyan-600 text-white transition">🧲 中軸磁吸：開</button>
+            <button type="button" onclick="resetCustomEdits()" class="px-2 py-1 text-[11px] font-bold rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 transition">↺ 重設控制點與大小</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 items-center">
+          <div id="topoStage" class="md:col-span-8 canvas-grid min-h-[340px] flex items-center justify-center p-3 select-none">
+            <svg id="topoSvg" class="w-full max-w-[360px] aspect-square overflow-visible" viewBox="0 0 400 400"><polygon points="200,12 388,200.00000000000003 200,388.00000000000006 11.999999999999972,200.00000000000003" fill="none" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="5 4"></polygon><line x1="200" y1="12" x2="200" y2="388.00000000000006" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="6 4" opacity="0.65"></line><path d="M200.0,113.5L206.0,108.2L212.7,103.8L219.8,100.3L227.4,97.7L235.3,96.1L243.2,95.6L251.2,96.1L259.1,97.7L266.6,100.3L273.8,103.8L280.5,108.2L286.5,113.5L291.8,119.5L296.2,126.2L299.7,133.4L302.3,140.9L303.9,148.8L304.4,156.8L303.9,164.7L302.3,172.6L299.7,180.2L296.2,187.3L291.8,194.0L286.5,200.0L200.0,286.5L113.5,200.0L108.2,194.0L103.8,187.3L100.3,180.2L97.7,172.6L96.1,164.7L95.6,156.8L96.1,148.8L97.7,140.9L100.3,133.4L103.8,126.2L108.2,119.5L113.5,113.5L119.5,108.2L126.2,103.8L133.4,100.3L140.9,97.7L148.8,96.1L156.8,95.6L164.7,96.1L172.6,97.7L180.2,100.3L187.3,103.8L194.0,108.2L200.0,113.5Z" fill="rgba(59,130,246,0.16)" stroke="#0f172a" stroke-width="1.2" fill-rule="evenodd"></path><path d="M200.0,113.5L206.0,108.2L212.7,103.8L219.8,100.3L227.4,97.7L235.3,96.1L243.2,95.6L251.2,96.1L259.1,97.7L266.6,100.3L273.8,103.8L280.5,108.2L286.5,113.5L291.8,119.5L296.2,126.2L299.7,133.4L302.3,140.9L303.9,148.8L304.4,156.8L303.9,164.7L302.3,172.6L299.7,180.2L296.2,187.3L291.8,194.0L286.5,200.0L200.0,286.5L113.5,200.0L108.2,194.0L103.8,187.3L100.3,180.2L97.7,172.6L96.1,164.7L95.6,156.8L96.1,148.8L97.7,140.9L100.3,133.4L103.8,126.2L108.2,119.5L113.5,113.5L119.5,108.2L126.2,103.8L133.4,100.3L140.9,97.7L148.8,96.1L156.8,95.6L164.7,96.1L172.6,97.7L180.2,100.3L187.3,103.8L194.0,108.2L200.0,113.5Z" fill="#1e293b" fill-rule="evenodd" opacity="0.78"></path><path d="M149.2,62.8 L200.0,113.5 L205.1,109.0 L210.7,105.0 L216.7,101.7 L223.0,99.0 L229.6,97.1 L236.4,96.0 L243.2,95.6 L250.1,96.0 L256.8,97.1 L263.4,99.0 L269.8,101.7 L275.8,105.0 L281.4,109.0 L286.5,113.5 L291.0,118.6 L295.0,124.2 L298.3,130.2 L301.0,136.6 L302.9,143.2 L304.0,149.9 L304.4,156.8 L304.0,163.6 L302.9,170.4 L301.0,177.0 L298.3,183.3 L295.0,189.3 L291.0,194.9 L286.5,200.0" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9"></path><path d="M228.8,142.3 L337.2,250.8" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9"></path><path d="M171.2,142.3 L308.4,279.6" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9"></path><path d="M142.3,171.2 L279.6,308.4" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9"></path><path d="M62.8,149.2 L250.8,337.2" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9"></path><path d="M250.8,62.8 L200.0,113.5 L194.9,109.0 L189.3,105.0 L183.3,101.7 L177.0,99.0 L170.4,97.1 L163.6,96.0 L156.8,95.6 L149.9,96.0 L143.2,97.1 L136.6,99.0 L130.2,101.7 L124.2,105.0 L118.6,109.0 L113.5,113.5 L109.0,118.6 L105.0,124.2 L101.7,130.2 L99.0,136.6 L97.1,143.2 L96.0,149.9 L95.6,156.8 L96.0,163.6 L97.1,170.4 L99.0,177.0 L101.7,183.3 L105.0,189.3 L109.0,194.9 L113.5,200.0" fill="none" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9"></path><path d="M171.2,142.3 L62.8,250.8" fill="none" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9"></path><path d="M228.8,142.3 L91.6,279.6" fill="none" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9"></path><path d="M257.7,171.2 L120.4,308.4" fill="none" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9"></path><path d="M337.2,149.2 L149.2,337.2" fill="none" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9"></path><g data-anchor="T" data-gidx="0" class="handle-grab"><circle cx="200.0" cy="113.5" r="9" fill="#059669" stroke="#ffffff" stroke-width="2.2"></circle><text x="200.0" y="116.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#ffffff" pointer-events="none">T</text></g><g data-anchor="B" data-gidx="0" class="handle-grab"><circle cx="200.0" cy="286.5" r="9" fill="#059669" stroke="#ffffff" stroke-width="2.2"></circle><text x="200.0" y="289.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#ffffff" pointer-events="none">B</text></g></svg>
+          </div>
+          <div class="md:col-span-4 p-4 space-y-3 border-t md:border-t-0 md:border-l border-slate-100 text-xs">
+            <div class="font-extrabold text-slate-800">刀模控制點資訊</div>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-200/70">
+                <div class="text-[10px] text-slate-500">格數規格</div>
+                <div id="statGrid" class="text-lg font-black font-mono text-slate-900">3×3</div>
+              </div>
+              <div class="bg-emerald-50/70 rounded-xl p-2.5 border border-emerald-200/70">
+                <div class="text-[10px] text-emerald-700">可調控制點</div>
+                <div id="statHandles" class="text-lg font-black font-mono text-emerald-700">2</div>
+              </div>
+              <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-200/70 col-span-2">
+                <div class="text-[10px] text-slate-500">控制點微調說明</div>
+                <div id="ctrlHintText" class="text-[11px] font-semibold text-slate-700 mt-1 leading-relaxed">沿中軸拖曳 T 或 B 控制點可調整內心大小與外框寬度。</div>
+              </div>
+            </div>
+            <div id="rayWarnBox" class="hidden text-[11px] font-bold text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-2">
+              ⚠️ 部分錨點進退刀射線穿過實心筆畫，建議拖曳控制點或微調縮放。
+            </div>
+            <div class="space-y-1.5 text-[11px] text-slate-600 pt-1">
+              <div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-600 inline-block"></span>可拖曳控制點（支援中軸磁吸）</div>
+              <div class="flex items-center gap-1.5"><span class="w-3 h-0.5 bg-blue-600 inline-block"></span>左側藍線 ／ <span class="w-3 h-0.5 bg-rose-600 inline-block"></span>右側紅線</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t border-slate-200 py-3 px-4 text-center text-[11px] text-slate-500 no-print">
+    百變織心工坊 ｜ 12款刀模精簡版 ｜ 新北市林口國中 李政憲老師・藝數摺學
+  </footer>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl shadow-lg toast-anim hidden"></div>
+
+  <!-- Export Warning Modal -->
+  <div id="exportWarnModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl border border-slate-200 shadow-xl max-w-md w-full p-5 space-y-3">
+      <div class="text-rose-600 font-extrabold text-sm">⚠️ 偵測到同片刀痕交錯，確定要匯出嗎？</div>
+      <p id="exportWarnText" class="text-xs text-slate-600 leading-relaxed"></p>
+      <div class="flex items-center justify-end gap-2 pt-2">
+        <button type="button" onclick="closeExportWarn()" class="px-3 py-1.5 text-xs font-bold rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700">取消</button>
+        <button type="button" onclick="autoFixAndCloseWarn()" class="px-3 py-1.5 text-xs font-bold rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white">🛡️ 先自動修復</button>
+        <button type="button" onclick="confirmForceExport()" class="px-3 py-1.5 text-xs font-bold rounded-xl bg-rose-600 hover:bg-rose-700 text-white">仍要匯出</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (() => {
+    // =========================================================================
+    // 1. CONSTANTS & NORMALIZED OVERLAP-SQUARE COORDINATES (u, v) ∈ [0,1]²
+    // =========================================================================
+    const SQRT2 = Math.SQRT2;
+    const MRES = 400;
+    const MCX = MRES / 2;
+    const MCY = MRES / 2;
+    const M_HALF_DIAG = (MRES - 24) / 2; // 188px
+    const M_S = M_HALF_DIAG * SQRT2;
+
+    const clamp = (val, lo, hi) => Math.max(lo, Math.min(hi, val));
+
+    function uvToScreen(u, v, cx, topY, S) {
+      const d = S / SQRT2;
+      return { x: cx + (u - v) * d, y: topY + (u + v) * d };
+    }
+    function screenToUV(sx, sy, cx, topY, S) {
+      const d = S / SQRT2;
+      const dx = (sx - cx) / d;
+      const dy = (sy - topY) / d;
+      return { u: (dy + dx) * 0.5, v: (dy - dx) * 0.5 };
+    }
+    function uvToMask(u, v) { return uvToScreen(u, v, MCX, MCY - M_HALF_DIAG, M_S); }
+    function maskToUV(px, py) { return screenToUV(px, py, MCX, MCY - M_HALF_DIAG, M_S); }
+    function uvToDXDY(u, v) { return { dx: u - v, dy: u + v - 1 }; }
+    function dxdyToUV(dx, dy) { return { u: (1 + dy + dx) * 0.5, v: (1 + dy - dx) * 0.5 }; }
+
+    // =========================================================================
+    // 2. PRESETS DEFINITION (ONLY 12 OFFICIAL DIE-CUT MODELS)
+    // =========================================================================
+    const PRESET_DEFS = {
+      // 基金會 / 數學會刀模 (4款)
+      diecut_pi: {
+        title: '基金會/數學會刀模_π', g: 2, a: '#5b7c99', b: '#f9a8b8', swap: true,
+        sourceType: 'shape', shapeKind: 'pi_diecut', scalePct: 68, scaleMin: 40, scaleMax: 85,
+        customAnchors: { T: { u: 0.16, v: 0.37 }, B: { u: 0.84, v: 0.64 } },
+        ctrlParams: {},
+        hint: '拖曳 T、B 綠色控制點可沿 π 輪廓調整進退刀切點，搭配「圖案整體縮放」微調大小。'
+      },
+      diecut_sigma: {
+        title: '基金會/數學會刀模_Σ', g: 2, a: '#5b7c99', b: '#f6cf46', swap: false,
+        sourceType: 'shape', shapeKind: 'sigma_diecut', scalePct: 66, scaleMin: 40, scaleMax: 85,
+        customAnchors: { T: { u: 0.27, v: 0.27 }, B: { u: 0.73, v: 0.73 } },
+        ctrlParams: {},
+        hint: '拖曳 T、B 綠色控制點可沿 Σ 輪廓調整進退刀切點，搭配「圖案整體縮放」微調大小。'
+      },
+      diecut_clover: {
+        title: '基金會/數學會刀模_幸運草', g: 4, a: '#f4efe6', b: '#4a6b8a', swap: true,
+        sourceType: 'diecut', diecutKind: 'clover', scalePct: 100, scaleMin: 75, scaleMax: 118,
+        customAnchors: {},
+        ctrlParams: { halfBand: 0.25, archR: 0.125 },
+        hint: '拖曳 T 調整花瓣帶寬位置，拖曳 A 調整葉片圓弧飽滿度。'
+      },
+      diecut_danish: {
+        title: '基金會/數學會刀模_丹麥之心', g: 3, a: '#eb8ba1', b: '#f2eee5', swap: true,
+        sourceType: 'diecut', diecutKind: 'danish', scalePct: 100, scaleMin: 75, scaleMax: 120,
+        customAnchors: {},
+        ctrlParams: { margin: 0.27 },
+        hint: '沿中軸拖曳 T 或 B 控制點可調整內心大小與外框寬度。'
+      },
+      // 出版社刀模 (8款)
+      pub_heart2: {
+        title: '出版社刀模_2×2愛心', g: 2, a: '#e8a8b4', b: '#cf3348', swap: true,
+        sourceType: 'diecut', diecutKind: 'heart2', scalePct: 100, scaleMin: 70, scaleMax: 125,
+        customAnchors: {},
+        ctrlParams: { t: 0.40, b: 0.75 },
+        hint: '沿中軸拖曳 T（心凹頂點）與 B（心底尖點）可微調愛心高度與位置。'
+      },
+      pub_star2: {
+        title: '出版社刀模_2×2星星', g: 2, a: '#3f1d70', b: '#e3d04b', swap: true,
+        sourceType: 'diecut', diecutKind: 'star2', scalePct: 100, scaleMin: 70, scaleMax: 115,
+        customAnchors: {},
+        ctrlParams: { rOut: 0.40, rIn: 0.178 },
+        hint: '拖曳 T 調整星星外徑大小，拖曳 Q 調整星角內凹銳利度。'
+      },
+      pub_heart3: {
+        title: '出版社刀模_3×3愛心', g: 3, a: '#e3b1bf', b: '#28428c', swap: false,
+        sourceType: 'diecut', diecutKind: 'heart3', scalePct: 100, scaleMin: 75, scaleMax: 120,
+        customAnchors: {},
+        ctrlParams: { v0: 1 / 3, v1: 2 / 3 },
+        hint: '沿中軸拖曳 T、B 控制點可微調內心上下切線位置與愛心大小。'
+      },
+      pub_tree3: {
+        title: '出版社刀模_3×3聖誕樹', g: 3, a: '#146b3a', b: '#e3d35b', swap: false,
+        sourceType: 'diecut', diecutKind: 'tree3', scalePct: 100, scaleMin: 75, scaleMax: 112,
+        customAnchors: {},
+        ctrlParams: { sx: 1.0, sy: 1.0 },
+        hint: '拖曳 T／B 調整聖誕樹高度，拖曳 R 調整樹冠寬度。'
+      },
+      pub_angel3: {
+        title: '出版社刀模_3×3天使', g: 3, a: '#f1f4f8', b: '#4e7eb8', swap: false,
+        sourceType: 'diecut', diecutKind: 'angel3', scalePct: 100, scaleMin: 75, scaleMax: 115,
+        customAnchors: {},
+        ctrlParams: { sx: 1.0, sy: 1.0 },
+        hint: '拖曳 T／B 調整天使身長比例，拖曳 R 調整雙翼展開寬度。'
+      },
+      pub_star3: {
+        title: '出版社刀模_3×3星星變形', g: 3, a: '#d6303a', b: '#f1f3f5', swap: true,
+        sourceType: 'diecut', diecutKind: 'star3', scalePct: 100, scaleMin: 78, scaleMax: 110,
+        customAnchors: {},
+        ctrlParams: { p0: 0.21, p1u: 0.71, p1v: 0.13, p2u: 0.91, p2v: 0.57 },
+        hint: '拖曳 T、R、B 控制點可對稱微調五角星各星角的位置與張力。'
+      },
+      pub_hex4: {
+        title: '出版社刀模_4×4六角星', g: 4, a: '#e6cf45', b: '#cc2832', swap: false,
+        sourceType: 'diecut', diecutKind: 'hex4', scalePct: 100, scaleMin: 70, scaleMax: 108,
+        customAnchors: {},
+        ctrlParams: { rOut: 0.44, rInRatio: 1 / Math.sqrt(3), margin: 0.125 },
+        hint: '拖曳 T 調整六角星外徑，拖曳 Q 調整內凹角度，拖曳 M 調整外框邊條寬度。'
+      },
+      pub_nine4: {
+        title: '出版社刀模_4×4九心', g: 4, a: '#e8b4c2', b: '#f5f6fa', swap: false,
+        sourceType: 'diecut', diecutKind: 'nine4', scalePct: 100, scaleMin: 75, scaleMax: 115,
+        customAnchors: {},
+        ctrlParams: { archR: 0.125 },
+        hint: '拖曳 A 控制點可微調九心半圓拱弧的高度比例。'
+      }
+    };
+
+    function createFaceFromPreset(key) {
+      const p = PRESET_DEFS[key] || PRESET_DEFS.diecut_danish;
+      return {
+        presetKey: key,
+        sourceType: p.sourceType,
+        shapeKind: p.shapeKind || '',
+        diecutKind: p.diecutKind || '',
+        scalePct: p.scalePct,
+        defaultScalePct: p.scalePct,
+        scaleMin: p.scaleMin,
+        scaleMax: p.scaleMax,
+        customAnchors: JSON.parse(JSON.stringify(p.customAnchors || {})),
+        ctrlParams: JSON.parse(JSON.stringify(p.ctrlParams || {})),
+        history: []
+      };
+    }
+
+    const state = {
+      activePresetKey: 'diecut_danish',
+      activePresetTitle: PRESET_DEFS.diecut_danish.title,
+      gridMode: PRESET_DEFS.diecut_danish.g,
+      structMode: 'double-same', // 'single' | 'double-same'
+      colorA: PRESET_DEFS.diecut_danish.a,
+      colorB: PRESET_DEFS.diecut_danish.b,
+      swapOrder: PRESET_DEFS.diecut_danish.swap,
+      sizeMM: 80,
+      foldBufPct: 8,
+      overshootMM: 2.0,
+      mirrorPrint: false,
+      autoLaser: true,
+      snapToCenter: true,
+      animProgress: 100,
+      animPlaying: false,
+      animSpeed: 1,
+      colorOrder: 'tb',
+      front: createFaceFromPreset('diecut_danish')
+    };
+
+    let computed = { front: null, sheet1: null, sheet2: null, val1: null, val2: null };
+    let dragOp = null;
+    let snapGlowActive = false;
+    let pendingExportMode = null;
+    let toastTimer = null;
+    let animRaf = null;
+    let lastAnimTs = 0;
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    // =========================================================================
+    // 3. MARCHING SQUARES & CONTOUR HELPERS (FOR π & Σ DIE-CUTS)
+    // =========================================================================
+    function edt1d(f, n, d, v, z) {
+      let k = 0; v[0] = 0; z[0] = -Infinity; z[1] = Infinity;
+      for (let q = 1; q < n; q++) {
+        let s = ((f[q] + q * q) - (f[v[k]] + v[k] * v[k])) / (2 * q - 2 * v[k]);
+        while (s <= z[k]) { k--; s = ((f[q] + q * q) - (f[v[k]] + v[k] * v[k])) / (2 * q - 2 * v[k]); }
+        k++; v[k] = q; z[k] = s; z[k + 1] = Infinity;
+      }
+      k = 0;
+      for (let q = 0; q < n; q++) {
+        while (z[k + 1] < q) k++;
+        const dx = q - v[k];
+        d[q] = dx * dx + f[v[k]];
+      }
+    }
+
+    function computeEDT(mask, W, H, featureVal) {
+      const INF = 1e12, grid = new Float64Array(W * H);
+      for (let i = 0; i < W * H; i++) grid[i] = (mask[i] === featureVal) ? 0 : INF;
+      const maxD = Math.max(W, H);
+      const f = new Float64Array(maxD), d = new Float64Array(maxD), v = new Int32Array(maxD), z = new Float64Array(maxD + 1);
+      for (let x = 0; x < W; x++) {
+        for (let y = 0; y < H; y++) f[y] = grid[y * W + x];
+        edt1d(f, H, d, v, z);
+        for (let y = 0; y < H; y++) grid[y * W + x] = d[y];
+      }
+      for (let y = 0; y < H; y++) {
+        const row = y * W;
+        for (let x = 0; x < W; x++) f[x] = grid[row + x];
+        edt1d(f, W, d, v, z);
+        for (let x = 0; x < W; x++) grid[row + x] = d[x];
+      }
+      return grid;
+    }
+
+    function applyFillet(mask, filletR) {
+      if (filletR <= 0) return mask;
+      const W = MRES, H = MRES, r2 = filletR * filletR;
+      const edtD = computeEDT(mask, W, H, 1);
+      const dil = new Uint8Array(W * H);
+      for (let y = 6; y < H - 6; y++) {
+        const row = y * W;
+        for (let x = 6; x < W - 6; x++) if (edtD[row + x] <= r2) dil[row + x] = 1;
+      }
+      const edtE = computeEDT(dil, W, H, 0);
+      const out = new Uint8Array(W * H);
+      for (let y = 6; y < H - 6; y++) {
+        const row = y * W;
+        for (let x = 6; x < W - 6; x++) if (edtE[row + x] >= r2) out[row + x] = 1;
+      }
+      return out;
+    }
+
+    function extractContours(mask, W, H) {
+      const edges = new Map();
+      function addEdge(x1, y1, x2, y2) {
+        const k1 = (y1 << 11) | x1, k2 = (y2 << 11) | x2;
+        if (!edges.has(k1)) edges.set(k1, []);
+        edges.get(k1).push(k2);
+      }
+      for (let y = 0; y < H - 1; y++) {
+        const r0 = y * W, r1 = (y + 1) * W;
+        for (let x = 0; x < W - 1; x++) {
+          const idx = (mask[r0 + x] << 3) | (mask[r0 + x + 1] << 2) | (mask[r1 + x + 1] << 1) | mask[r1 + x];
+          if (idx === 0 || idx === 15) continue;
+          const tx = 2 * x + 1, ty = 2 * y, rx = 2 * x + 2, ry = 2 * y + 1, bx = 2 * x + 1, by = 2 * y + 2, lx = 2 * x, ly = 2 * y + 1;
+          switch (idx) {
+            case 1: addEdge(bx, by, lx, ly); break;
+            case 2: addEdge(rx, ry, bx, by); break;
+            case 3: addEdge(rx, ry, lx, ly); break;
+            case 4: addEdge(tx, ty, rx, ry); break;
+            case 5: addEdge(tx, ty, lx, ly); addEdge(bx, by, rx, ry); break;
+            case 6: addEdge(tx, ty, bx, by); break;
+            case 7: addEdge(tx, ty, lx, ly); break;
+            case 8: addEdge(lx, ly, tx, ty); break;
+            case 9: addEdge(bx, by, tx, ty); break;
+            case 10: addEdge(lx, ly, bx, by); addEdge(rx, ry, tx, ty); break;
+            case 11: addEdge(rx, ry, tx, ty); break;
+            case 12: addEdge(lx, ly, rx, ry); break;
+            case 13: addEdge(bx, by, rx, ry); break;
+            case 14: addEdge(lx, ly, bx, by); break;
+          }
+        }
+      }
+      const loops = [];
+      for (const [startKey, list] of edges.entries()) {
+        while (list.length > 0) {
+          const loop = [];
+          let cur = startKey, next = list.pop();
+          loop.push({ x: (cur & 0x7ff) * 0.5, y: (cur >> 11) * 0.5 });
+          let g = 0;
+          while (next !== startKey && g++ < 80000) {
+            loop.push({ x: (next & 0x7ff) * 0.5, y: (next >> 11) * 0.5 });
+            const adj = edges.get(next);
+            if (!adj || !adj.length) break;
+            cur = next; next = adj.pop();
+          }
+          if (loop.length >= 6) loops.push(loop);
+        }
+      }
+      return loops;
+    }
+
+    function rdpClosed(pts, eps) {
+      if (pts.length <= 5 || eps <= 0) return pts;
+      let maxD = -1, split = 1;
+      for (let i = 1; i < pts.length; i++) {
+        const d = (pts[i].x - pts[0].x) ** 2 + (pts[i].y - pts[0].y) ** 2;
+        if (d > maxD) { maxD = d; split = i; }
+      }
+      function simOpen(arr) {
+        if (arr.length <= 2) return arr;
+        const a = arr[0], b = arr[arr.length - 1];
+        const dx = b.x - a.x, dy = b.y - a.y, l2 = dx * dx + dy * dy;
+        let md = -1, idx = 0;
+        for (let i = 1; i < arr.length - 1; i++) {
+          let d2;
+          if (l2 === 0) d2 = (arr[i].x - a.x) ** 2 + (arr[i].y - a.y) ** 2;
+          else {
+            const t = Math.max(0, Math.min(1, ((arr[i].x - a.x) * dx + (arr[i].y - a.y) * dy) / l2));
+            d2 = (arr[i].x - (a.x + t * dx)) ** 2 + (arr[i].y - (a.y + t * dy)) ** 2;
+          }
+          if (d2 > md) { md = d2; idx = i; }
+        }
+        if (md > eps * eps) {
+          const L = simOpen(arr.slice(0, idx + 1)), R = simOpen(arr.slice(idx));
+          return L.slice(0, -1).concat(R);
+        }
+        return [a, b];
+      }
+      const h1 = simOpen(pts.slice(0, split + 1)), h2 = simOpen(pts.slice(split).concat([pts[0]]));
+      return h1.slice(0, -1).concat(h2.slice(0, -1));
+    }
+
+    function polyArea(pts) {
+      let a = 0;
+      for (let i = 0; i < pts.length; i++) {
+        const p = pts[i], q = pts[(i + 1) % pts.length];
+        a += p.x * q.y - q.x * p.y;
+      }
+      return a * 0.5;
+    }
+
+    function projectOntoContourUV(polyUV, u, v, snapCenter = false) {
+      const N = polyUV.length;
+      let best = { segIdx: 0, t: 0, u: polyUV[0].u, v: polyUV[0].v, dist2: Infinity, snapped: false };
+
+      if (snapCenter && Math.abs(u - v) < 0.035) {
+        let bestSym = null, bestSymD2 = Infinity;
+        for (let i = 0; i < N; i++) {
+          const a = polyUV[i], b = polyUV[(i + 1) % N];
+          const da = a.u - a.v, db = b.u - b.v;
+          if ((da <= 0 && db >= 0) || (da >= 0 && db <= 0)) {
+            const denom = da - db;
+            const t = Math.abs(denom) < 1e-9 ? 0.5 : Math.max(0, Math.min(1, da / denom));
+            const pu = a.u + (b.u - a.u) * t, pv = a.v + (b.v - a.v) * t;
+            const d2 = (pu - u) ** 2 + (pv - v) ** 2;
+            if (d2 < bestSymD2) {
+              bestSymD2 = d2;
+              bestSym = { segIdx: i, t, u: (pu + pv) * 0.5, v: (pu + pv) * 0.5, dist2: d2, snapped: true };
+            }
+          }
+        }
+        if (bestSym && bestSymD2 < 0.04) return bestSym;
+      }
+
+      for (let i = 0; i < N; i++) {
+        const a = polyUV[i], b = polyUV[(i + 1) % N];
+        const du = b.u - a.u, dv = b.v - a.v, l2 = du * du + dv * dv;
+        let t = 0;
+        if (l2 > 1e-12) t = Math.max(0, Math.min(1, ((u - a.u) * du + (v - a.v) * dv) / l2));
+        const pu = a.u + du * t, pv = a.v + dv * t;
+        const d2 = (pu - u) ** 2 + (pv - v) ** 2;
+        if (d2 < best.dist2) best = { segIdx: i, t, u: pu, v: pv, dist2: d2, snapped: false };
+      }
+      return best;
+    }
+
+    function rayHitsMaskUV(mask, u0, v0, u1, v1) {
+      const m0 = uvToMask(u0, v0), m1 = uvToMask(u1, v1);
+      const steps = 60;
+      let hits = 0;
+      for (let s = 3; s <= steps - 3; s++) {
+        const t = s / steps;
+        const ix = Math.round(m0.x + (m1.x - m0.x) * t);
+        const iy = Math.round(m0.y + (m1.y - m0.y) * t);
+        if (ix >= 0 && ix < MRES && iy >= 0 && iy < MRES && mask[iy * MRES + ix] === 1) hits++;
+      }
+      return hits > 2;
+    }
+
+    function sampleContourDense(polyUV) {
+      const samples = [];
+      const N = polyUV.length;
+      for (let i = 0; i < N; i++) {
+        const a = polyUV[i], b = polyUV[(i + 1) % N];
+        const len = Math.hypot(b.u - a.u, b.v - a.v);
+        const steps = Math.max(1, Math.ceil(len / 0.01));
+        for (let s = 0; s < steps; s++) {
+          const t = s / steps;
+          samples.push({ segIdx: i, t, u: a.u + (b.u - a.u) * t, v: a.v + (b.v - a.v) * t });
+        }
+      }
+      return samples;
+    }
+
+    function find2AnchorsUV(polyUV, mask, customT, customB, forceSym = false) {
+      const samples = sampleContourDense(polyUV);
+      const symW = forceSym ? 1.8 : 0.55;
+      function pick(isTop) {
+        let bestV = null, bestVS = Infinity, bestA = samples[0], bestAS = Infinity;
+        for (const p of samples) {
+          const score = isTop ? (p.u + p.v) + symW * Math.abs(p.u - p.v) : (2 - (p.u + p.v)) + symW * Math.abs(p.u - p.v);
+          if (score < bestAS) { bestAS = score; bestA = p; }
+          const blk = isTop
+            ? (rayHitsMaskUV(mask, 0, p.v, p.u, p.v) || rayHitsMaskUV(mask, p.u, 0, p.u, p.v))
+            : (rayHitsMaskUV(mask, p.u, p.v, 1, p.v) || rayHitsMaskUV(mask, p.u, p.v, p.u, 1));
+          if (!blk && score < bestVS) { bestVS = score; bestV = p; }
+        }
+        return bestV || bestA;
+      }
+      const T = (customT && !forceSym) ? projectOntoContourUV(polyUV, customT.u, customT.v, false) : pick(true);
+      const B = (customB && !forceSym) ? projectOntoContourUV(polyUV, customB.u, customB.v, false) : pick(false);
+      return { T, B };
+    }
+
+    function insertAnchorsIntoContour(polyUV, anchorMap) {
+      const N = polyUV.length, pts = [], indices = {};
+      for (let i = 0; i < N; i++) {
+        pts.push(polyUV[i]);
+        const ins = [];
+        for (const [k, a] of Object.entries(anchorMap)) {
+          if (a.segIdx === i) ins.push({ k, t: a.t, pt: { u: a.u, v: a.v } });
+        }
+        ins.sort((a, b) => a.t - b.t);
+        for (const item of ins) { pts.push(item.pt); indices[item.k] = pts.length - 1; }
+      }
+      return { pts, indices };
+    }
+
+    function walkArc(pts, fromIdx, toIdx, cw = true) {
+      const M = pts.length, out = [];
+      for (let k = 0; k <= M; k++) {
+        const i = cw ? (fromIdx + k) % M : (fromIdx - k + M * 4) % M;
+        out.push(pts[i]);
+        if (i === toIdx) break;
+      }
+      return out;
+    }
+
+    function splitContour2(polyUV, ancT, ancB) {
+      const { pts, indices } = insertAnchorsIntoContour(polyUV, { T: ancT, B: ancB });
+      const c1 = walkArc(pts, indices.T ?? 0, indices.B ?? Math.floor(pts.length / 2), true);
+      const c2 = walkArc(pts, indices.T ?? 0, indices.B ?? Math.floor(pts.length / 2), false);
+      const avg1 = c1.reduce((s, p) => s + (p.u - p.v), 0) / c1.length;
+      const avg2 = c2.reduce((s, p) => s + (p.u - p.v), 0) / c2.length;
+      return avg1 <= avg2 ? { chainLeft: c1, chainRight: c2 } : { chainLeft: c2, chainRight: c1 };
+    }
+
+    function rasterizeOfficialSymbol(face) {
+      const W = MRES, H = MRES;
+      const c = document.createElement('canvas'); c.width = W; c.height = H;
+      const ctx = c.getContext('2d', { willReadFrequently: true });
+      ctx.clearRect(0, 0, W, H);
+
+      const scale = face.scalePct / 100;
+      const maxBox = M_HALF_DIAG * 1.18 * scale;
+      const r = maxBox * 0.5;
+
+      ctx.save();
+      ctx.translate(MCX, MCY);
+      ctx.fillStyle = '#000';
+      ctx.beginPath();
+      if (face.shapeKind === 'pi_diecut') {
+        ctx.moveTo(-r * 0.90, -r * 0.72);
+        ctx.quadraticCurveTo(-r * 0.90, -r * 0.86, -r * 0.74, -r * 0.86);
+        ctx.lineTo(r * 0.74, -r * 0.86);
+        ctx.quadraticCurveTo(r * 0.90, -r * 0.86, r * 0.90, -r * 0.70);
+        ctx.lineTo(r * 0.90, -r * 0.52);
+        ctx.quadraticCurveTo(r * 0.90, -r * 0.40, r * 0.76, -r * 0.40);
+        ctx.lineTo(r * 0.52, -r * 0.40);
+        ctx.quadraticCurveTo(r * 0.48, r * 0.08, r * 0.54, r * 0.42);
+        ctx.quadraticCurveTo(r * 0.58, r * 0.54, r * 0.72, r * 0.54);
+        ctx.lineTo(r * 0.80, r * 0.54);
+        ctx.quadraticCurveTo(r * 0.90, r * 0.54, r * 0.90, r * 0.68);
+        ctx.quadraticCurveTo(r * 0.90, r * 0.86, r * 0.64, r * 0.86);
+        ctx.lineTo(r * 0.46, r * 0.86);
+        ctx.quadraticCurveTo(r * 0.22, r * 0.86, r * 0.16, r * 0.54);
+        ctx.quadraticCurveTo(r * 0.12, r * 0.14, r * 0.16, -r * 0.40);
+        ctx.lineTo(-r * 0.18, -r * 0.40);
+        ctx.quadraticCurveTo(-r * 0.20, r * 0.24, -r * 0.34, r * 0.74);
+        ctx.quadraticCurveTo(-r * 0.38, r * 0.86, -r * 0.54, r * 0.86);
+        ctx.lineTo(-r * 0.74, r * 0.86);
+        ctx.quadraticCurveTo(-r * 0.86, r * 0.86, -r * 0.82, r * 0.72);
+        ctx.quadraticCurveTo(-r * 0.60, r * 0.18, -r * 0.58, -r * 0.40);
+        ctx.lineTo(-r * 0.76, -r * 0.40);
+        ctx.quadraticCurveTo(-r * 0.90, -r * 0.40, -r * 0.90, -r * 0.54);
+      } else {
+        ctx.moveTo(-r * 0.76, -r * 0.84);
+        ctx.lineTo(r * 0.78, -r * 0.84);
+        ctx.lineTo(r * 0.78, -r * 0.36);
+        ctx.lineTo(r * 0.44, -r * 0.36);
+        ctx.lineTo(r * 0.44, -r * 0.54);
+        ctx.lineTo(-r * 0.26, -r * 0.54);
+        ctx.lineTo(r * 0.32, 0);
+        ctx.lineTo(-r * 0.26, r * 0.54);
+        ctx.lineTo(r * 0.44, r * 0.54);
+        ctx.lineTo(r * 0.44, r * 0.36);
+        ctx.lineTo(r * 0.78, r * 0.36);
+        ctx.lineTo(r * 0.78, r * 0.84);
+        ctx.lineTo(-r * 0.76, r * 0.84);
+        ctx.lineTo(-r * 0.76, r * 0.54);
+        ctx.lineTo(-r * 0.18, 0);
+        ctx.lineTo(-r * 0.76, -r * 0.54);
+      }
+      ctx.closePath(); ctx.fill(); ctx.restore();
+
+      const data = ctx.getImageData(0, 0, W, H).data;
+      const mask = new Uint8Array(W * H);
+      for (let y = 10; y < H - 10; y++) {
+        const row = y * W;
+        for (let x = 10; x < W - 10; x++) if (data[(row + x) * 4 + 3] >= 115) mask[row + x] = 1;
+      }
+      return mask;
+    }
+
+    function extractOuterAndHolesUV(mask) {
+      const raw = extractContours(mask, MRES, MRES).map(l => rdpClosed(l, 1.4)).filter(l => l.length >= 3);
+      raw.sort((a, b) => Math.abs(polyArea(b)) - Math.abs(polyArea(a)));
+      if (!raw.length) {
+        const fallback = [{ u: 0.35, v: 0.35 }, { u: 0.65, v: 0.35 }, { u: 0.65, v: 0.65 }, { u: 0.35, v: 0.65 }];
+        return { outerUV: fallback, holesUV: [], rawMaskLoops: [] };
+      }
+      let outerMask = raw[0];
+      if (polyArea(outerMask) < 0) outerMask = outerMask.slice().reverse();
+      return {
+        outerUV: outerMask.map(p => maskToUV(p.x, p.y)),
+        holesUV: raw.slice(1).map(l => l.map(p => maskToUV(p.x, p.y))),
+        rawMaskLoops: raw
+      };
+    }
+
+    function loopsToSvgD(loops) {
+      let d = '';
+      for (const pts of loops) {
+        if (pts.length < 3) continue;
+        d += `M${pts[0].x.toFixed(1)},${pts[0].y.toFixed(1)}`;
+        for (let i = 1; i < pts.length; i++) d += `L${pts[i].x.toFixed(1)},${pts[i].y.toFixed(1)}`;
+        d += 'Z';
+      }
+      return d;
+    }
+
+    // =========================================================================
+    // 4. ANALYTICAL DIE-CUTS (10 MODELS) WITH SCALE + INTERACTIVE CONTROL POINTS
+    // =========================================================================
+    function sampleSemiArchUV(cu, cv, rad, dirV, steps = 24) {
+      const pts = [];
+      for (let i = 0; i <= steps; i++) {
+        const theta = (Math.PI * i) / steps;
+        pts.push({
+          u: cu - rad * Math.cos(theta),
+          v: cv + dirV * rad * Math.sin(theta)
+        });
+      }
+      return pts;
+    }
+
+    function sampleQuadUV(p0, pc, p1, steps = 10) {
+      const pts = [];
+      for (let i = 0; i <= steps; i++) {
+        const t = i / steps, mt = 1 - t;
+        pts.push({
+          u: mt * mt * p0.u + 2 * mt * t * pc.u + t * t * p1.u,
+          v: mt * mt * p0.v + 2 * mt * t * pc.v + t * t * p1.v
+        });
+      }
+      return pts;
+    }
+
+    function sampleCubicDXDY(p0, p1, p2, p3, steps = 10) {
+      const pts = [];
+      for (let i = 0; i <= steps; i++) {
+        const t = i / steps, mt = 1 - t;
+        const dx = mt * mt * mt * p0[0] + 3 * mt * mt * t * p1[0] + 3 * mt * t * t * p2[0] + t * t * t * p3[0];
+        const dy = mt * mt * mt * p0[1] + 3 * mt * mt * t * p1[1] + 3 * mt * t * t * p2[1] + t * t * t * p3[1];
+        pts.push(dxdyToUV(dx, dy));
+      }
+      return pts;
+    }
+
+    function buildAnalyticalDiecut(face) {
+      const diecutKind = face.diecutKind || 'danish';
+      const cp = face.ctrlParams || {};
+      const scale = face.scalePct / 100;
+      const fgCellParity = 0;
+      const outerSheet = (fgCellParity === (state.swapOrder ? 1 : 0)) ? 1 : 2;
+      let cutsL = [], cutsR = [], groups = [], anchorHandles = [];
+      let pinchT = null;
+      let pinchB = null;
+      let pinchCell = null;
+      let outerBumps = false;
+      let bumpR = 0.125;
+      let exactFoldJoin = false;
+      let star3Edges = null;
+      let danishM = 0.27;
+      const swapP = arr => arr.map(p => ({ u: p.v, v: p.u }));
+
+      if (diecutKind === 'clover') {
+        const halfBand = clamp((cp.halfBand ?? 0.25) * scale, 0.16, 0.34);
+        const v0 = 0.5 - halfBand;
+        const v2 = 0.5 + halfBand;
+        const archR = clamp((cp.archR ?? 0.125) * scale, 0.055, Math.min(v0 - 0.03, halfBand * 0.5));
+        const c1 = 0.5 - archR;
+        const c2 = 0.5 + archR;
+
+        const topCut = [
+          { u: 0, v: v0 },
+          ...sampleSemiArchUV(c1, v0, archR, -1, 18),
+          ...sampleSemiArchUV(c2, v0, archR, -1, 18).slice(1),
+          { u: 1, v: v0 }
+        ];
+        const midCut = [{ u: 0, v: 0.50 }, { u: 1, v: 0.50 }];
+        const botCut = [
+          { u: 0, v: v2 },
+          ...sampleSemiArchUV(c1, v2, archR, 1, 18),
+          ...sampleSemiArchUV(c2, v2, archR, 1, 18).slice(1),
+          { u: 1, v: v2 }
+        ];
+        cutsL = [topCut, midCut, botCut];
+        cutsR = cutsL.map(swapP);
+
+        const aTop1 = sampleSemiArchUV(c1, v0, archR, -1, 16);
+        const aTop2 = sampleSemiArchUV(c2, v0, archR, -1, 16);
+        const aBot1 = sampleSemiArchUV(c1, v2, archR, 1, 16);
+        const aBot2 = sampleSemiArchUV(c2, v2, archR, 1, 16);
+
+        const petalTop   = [...aTop1, { u: 0.5, v: 0.5 }, ...swapP(aTop1).reverse()];
+        const petalRight = [...aTop2, ...swapP(aBot1), { u: 0.5, v: 0.5 }];
+        const petalBot   = [{ u: 0.5, v: 0.5 }, ...swapP(aBot2), ...aBot2.slice().reverse()];
+        const petalLeft  = [{ u: 0.5, v: 0.5 }, ...aBot1.slice().reverse(), ...swapP(aTop2).reverse()];
+        groups = [petalTop, petalRight, petalBot, petalLeft].map(outerUV => ({ outerUV, holesUV: [], rawMaskLoops: [] }));
+        anchorHandles = [
+          { key: 'T', label: 'T', u: v0, v: v0, groupIdx: 0 },
+          { key: 'A', label: 'A', u: c1, v: v0 - archR, groupIdx: 0 }
+        ];
+
+      } else if (diecutKind === 'danish') {
+        const baseHalf = 0.5 - (cp.margin ?? 0.27);
+        const halfInner = clamp(baseHalf * scale, 0.14, 0.34);
+        const m = 0.5 - halfInner;
+        const mEnd = 0.5 + halfInner;
+        const step = (mEnd - m) / 3;
+        danishM = m;
+
+        const archCut = [{ u: 0, v: m }, ...sampleSemiArchUV(0.50, m, halfInner, -1, 28)];
+        archCut.reachesFold = false;
+        const innerTop = [{ u: m + step, v: m }, { u: 1.0, v: m }];
+        const innerM1  = [{ u: m, v: m + step }, { u: 1.0, v: m + step }];
+        const innerM2  = [{ u: m, v: m + step * 2 }, { u: 1.0, v: m + step * 2 }];
+        const botFull  = [{ u: 0.0, v: mEnd }, { u: 1.0, v: mEnd }];
+
+        cutsL = [archCut, innerTop, innerM1, innerM2, botFull];
+        cutsR = cutsL.map(c => {
+          const swapped = swapP(c);
+          if (c.reachesFold === false) swapped.reachesFold = false;
+          return swapped;
+        });
+
+        const archRUV = sampleSemiArchUV(0.50, m, halfInner, -1, 24);
+        const archLUV = swapP(archRUV);
+        const heartUV = [...archRUV, { u: mEnd, v: mEnd }, ...archLUV.slice().reverse()];
+        groups = [{ outerUV: heartUV, holesUV: [], rawMaskLoops: [] }];
+        anchorHandles = [
+          { key: 'T', label: 'T', u: m, v: m, groupIdx: 0 },
+          { key: 'B', label: 'B', u: mEnd, v: mEnd, groupIdx: 0 }
+        ];
+
+      } else if (diecutKind === 'heart2') {
+        exactFoldJoin = true;
+        const rawT = cp.t ?? 0.40;
+        const rawB = cp.b ?? 0.75;
+        const mid = (rawT + rawB) * 0.5;
+        const half = clamp(((rawB - rawT) * 0.5) * scale, 0.10, 0.30);
+        const t = clamp(mid - half, 0.14, 0.52);
+        const b = clamp(mid + half, t + 0.18, 0.90);
+        const r = (b - t) * 0.5;
+        const cMid = (t + b) * 0.5;
+
+        const leftArch = [];
+        for (let i = 0; i <= 28; i++) {
+          const th = (Math.PI * i) / 28;
+          leftArch.push({ u: t - r * Math.sin(th), v: cMid - r * Math.cos(th) });
+        }
+        const mainL = [{ u: 0, v: t }, ...leftArch, { u: 1, v: b }];
+        cutsL = [mainL];
+        cutsR = [swapP(mainL)];
+        pinchT = { u: t, v: t };
+        pinchB = { u: b, v: b };
+        pinchCell = { i: 0, j: 0 };
+        const rightArch = swapP(leftArch);
+        groups = [{ outerUV: [...rightArch, { u: b, v: b }, ...leftArch.slice().reverse()], holesUV: [], rawMaskLoops: [] }];
+        anchorHandles = [
+          { key: 'T', label: 'T', u: t, v: t, groupIdx: 0 },
+          { key: 'B', label: 'B', u: b, v: b, groupIdx: 0 }
+        ];
+
+      } else if (diecutKind === 'star2') {
+        const rOut = clamp((cp.rOut ?? 0.40) * scale, 0.18, 0.46);
+        const rIn = clamp((cp.rIn ?? 0.178) * scale, 0.08, rOut * 0.72);
+        const starPts = [];
+        for (let i = 0; i < 10; i++) {
+          const rad = (i % 2 === 0) ? rOut : rIn;
+          const ang = -Math.PI / 2 + (i * Math.PI) / 5;
+          starPts.push(dxdyToUV(Math.cos(ang) * rad, Math.sin(ang) * rad));
+        }
+        const leftChain  = [starPts[0], starPts[9], starPts[8], starPts[7], starPts[6], starPts[5]];
+        const rightChain = [starPts[0], starPts[1], starPts[2], starPts[3], starPts[4], starPts[5]];
+        cutsL = [[{ u: 0, v: starPts[0].v }, ...leftChain, { u: 1, v: starPts[5].v }]];
+        cutsR = [[{ u: starPts[0].u, v: 0 }, ...rightChain, { u: starPts[5].u, v: 1 }]];
+        pinchT = { u: starPts[0].u, v: starPts[0].v };
+        pinchCell = { i: 0, j: 0 };
+        groups = [{ outerUV: starPts, holesUV: [], rawMaskLoops: [] }];
+        anchorHandles = [
+          { key: 'T', label: 'T', u: starPts[0].u, v: starPts[0].v, groupIdx: 0 },
+          { key: 'Q', label: 'Q', u: starPts[1].u, v: starPts[1].v, groupIdx: 0 }
+        ];
+
+      } else if (diecutKind === 'heart3') {
+        const rawV0 = cp.v0 ?? (1 / 3);
+        const rawV1 = cp.v1 ?? (2 / 3);
+        const mid = (rawV0 + rawV1) * 0.5;
+        const half = clamp(((rawV1 - rawV0) * 0.5) * scale, 0.10, 0.28);
+        const v0 = clamp(mid - half, 0.16, 0.44);
+        const v1 = clamp(mid + half, v0 + 0.18, 0.86);
+        const rad = (v1 - v0) * 0.5;
+        const cu = (v0 + v1) * 0.5;
+
+        const c0 = [{ u: 0, v: v0 }, ...sampleSemiArchUV(cu, v0, rad, -1, 28), { u: 1, v: v0 }];
+        const c1 = [{ u: 0, v: v1 }, { u: 1, v: v1 }];
+        cutsL = [c0, c1];
+        cutsR = [swapP(c0), swapP(c1)];
+        const archR = sampleSemiArchUV(cu, v0, rad, -1, 24);
+        const archL = swapP(archR);
+        groups = [{ outerUV: [...archR, { u: v1, v: v1 }, ...archL.slice().reverse()], holesUV: [], rawMaskLoops: [] }];
+        anchorHandles = [
+          { key: 'T', label: 'T', u: v0, v: v0, groupIdx: 0 },
+          { key: 'B', label: 'B', u: v1, v: v1, groupIdx: 0 }
+        ];
+
+      } else if (diecutKind === 'tree3') {
+        exactFoldJoin = true;
+        const sx = clamp((cp.sx ?? 1.0) * scale, 0.65, 1.18);
+        const sy = clamp((cp.sy ?? 1.0) * scale, 0.65, 1.15);
+        const scPt = ([dx, dy]) => dxdyToUV(clamp(dx * sx, -0.47, 0.47), clamp(dy * sy, -0.84, 0.84));
+        const rightHalfDXDY = [
+          [0,     -0.74], [0.048, -0.59], [0.175, -0.59], [0.075, -0.49],
+          [0.118, -0.35], [0.036, -0.41], [0.175, -0.19], [0.095, -0.19],
+          [0.255, -0.02], [0.155, -0.02], [0.340,  0.16], [0.220,  0.16],
+          [0.425,  0.34]
+        ];
+        const lowerRightDXDY = [
+          [0.425, 0.34], [0.115, 0.34], [0.155, 0.66], [0, 0.66]
+        ];
+        const arcTR = rightHalfDXDY.map(scPt);
+        const arcRB = lowerRightDXDY.map(scPt);
+        const arcTL = swapP(arcTR);
+        const arcLB = swapP(arcRB);
+        const T = arcTR[0], R = arcTR[arcTR.length - 1], B = arcRB[arcRB.length - 1], L = arcTL[arcTL.length - 1];
+
+        cutsL = [
+          [{ u: 0, v: T.v }, ...arcTR, { u: 1, v: R.v }],
+          [{ u: 0, v: L.v }, ...arcLB, { u: 1, v: B.v }]
+        ];
+        cutsR = [
+          [{ u: T.u, v: 0 }, ...arcTL, { u: L.u, v: 1 }],
+          [{ u: R.u, v: 0 }, ...arcRB, { u: B.u, v: 1 }]
+        ];
+        const fullTree = [...arcTR, ...arcRB.slice(1), ...arcLB.slice(0, -1).reverse(), ...arcTL.slice(1, -1).reverse()];
+        groups = [{ outerUV: fullTree, holesUV: [], rawMaskLoops: [] }];
+        anchorHandles = [
+          { key: 'T', label: 'T', u: T.u, v: T.v, groupIdx: 0 },
+          { key: 'R', label: 'R', u: R.u, v: R.v, groupIdx: 0 },
+          { key: 'B', label: 'B', u: B.u, v: B.v, groupIdx: 0 }
+        ];
+
+      } else if (diecutKind === 'angel3') {
+        exactFoldJoin = true;
+        const sx = clamp((cp.sx ?? 1.0) * scale, 0.68, 1.18);
+        const sy = clamp((cp.sy ?? 1.0) * scale, 0.68, 1.22);
+        const scaleArr = arr => arr.map(p => {
+          const { dx, dy } = uvToDXDY(p.u, p.v);
+          return dxdyToUV(clamp(dx * sx, -0.58, 0.58), clamp(dy * sy, -0.78, 0.78));
+        });
+
+        const arcTRRaw = [];
+        for (let i = 0; i <= 18; i++) {
+          const ang = -Math.PI / 2 + (i / 18) * (Math.PI * 0.80);
+          arcTRRaw.push(dxdyToUV(Math.cos(ang) * 0.21, -0.35 + Math.sin(ang) * 0.21));
+        }
+        const neck = [Math.cos(Math.PI * 0.30) * 0.21, -0.35 + Math.sin(Math.PI * 0.30) * 0.21];
+        const wingTop = sampleCubicDXDY(neck, [0.24, -0.25], [0.42, -0.27], [0.49, -0.15], 12);
+        const wingOuter = sampleCubicDXDY([0.49, -0.15], [0.52, -0.09], [0.51, -0.04], [0.49, -0.01], 6);
+        arcTRRaw.push(...wingTop.slice(1), ...wingOuter.slice(1));
+
+        const feather1 = sampleCubicDXDY([0.49, -0.01], [0.47, 0.11], [0.39, 0.16], [0.34, 0.11], 10);
+        const feather2 = sampleCubicDXDY([0.34,  0.11], [0.30, 0.21], [0.21, 0.23], [0.16, 0.17], 10);
+        const skirtSide = sampleCubicDXDY([0.16, 0.17], [0.19, 0.30], [0.24, 0.42], [0.25, 0.49], 10);
+        const skirtHem  = sampleCubicDXDY([0.25, 0.49], [0.25, 0.56], [0.14, 0.56], [0,    0.56], 10);
+        const arcRBRaw = [...feather1, ...feather2.slice(1), ...skirtSide.slice(1), ...skirtHem.slice(1)];
+
+        const arcTR = scaleArr(arcTRRaw);
+        const arcRB = scaleArr(arcRBRaw);
+        const arcTL = swapP(arcTR);
+        const arcLB = swapP(arcRB);
+        const T = arcTR[0], R = arcTR[arcTR.length - 1], B = arcRB[arcRB.length - 1], L = arcTL[arcTL.length - 1];
+
+        cutsL = [
+          [{ u: 0, v: T.v }, ...arcTR, { u: 1, v: R.v }],
+          [{ u: 0, v: L.v }, ...arcLB, { u: 1, v: B.v }]
+        ];
+        cutsR = [
+          [{ u: T.u, v: 0 }, ...arcTL, { u: L.u, v: 1 }],
+          [{ u: R.u, v: 0 }, ...arcRB, { u: B.u, v: 1 }]
+        ];
+        const fullAngel = [...arcTR, ...arcRB.slice(1), ...arcLB.slice(0, -1).reverse(), ...arcTL.slice(1, -1).reverse()];
+        groups = [{ outerUV: fullAngel, holesUV: [], rawMaskLoops: [] }];
+        anchorHandles = [
+          { key: 'T', label: 'T', u: T.u, v: T.v, groupIdx: 0 },
+          { key: 'R', label: 'R', u: R.u, v: R.v, groupIdx: 0 },
+          { key: 'B', label: 'B', u: B.u, v: B.v, groupIdx: 0 }
+        ];
+
+      } else if (diecutKind === 'star3') {
+        exactFoldJoin = true;
+        const scUV = (u, v) => ({
+          u: clamp(0.5 + (u - 0.5) * scale, 0.05, 0.95),
+          v: clamp(0.5 + (v - 0.5) * scale, 0.05, 0.95)
+        });
+        const p0v = clamp(cp.p0 ?? 0.21, 0.12, 0.32);
+        const P0 = scUV(p0v, p0v);
+        const P1 = scUV(clamp(cp.p1u ?? 0.71, 0.58, 0.85), clamp(cp.p1v ?? 0.13, 0.06, 0.28));
+        const P2 = scUV(clamp(cp.p2u ?? 0.91, 0.72, 0.95), clamp(cp.p2v ?? 0.57, 0.44, 0.72));
+        const P3 = { u: P2.v, v: P2.u };
+        const P4 = { u: P1.v, v: P1.u };
+        const Q0 = scUV(0.47, 0.34), Q1 = scUV(0.66, 0.43), Q2 = scUV(0.64, 0.64);
+        const Q3 = { u: Q1.v, v: Q1.u }, Q4 = { u: Q0.v, v: Q0.u };
+
+        const eP0Q0 = sampleQuadUV(P0, { u: (P0.u + Q0.u) * 0.5 + 0.01, v: (P0.v + Q0.v) * 0.5 - 0.025 }, Q0, 10);
+        const eQ0P1 = sampleQuadUV(Q0, { u: (Q0.u + P1.u) * 0.5 - 0.02, v: (Q0.v + P1.v) * 0.5 - 0.035 }, P1, 10);
+        const eP4Q3 = sampleQuadUV(P4, { u: (P4.u + Q3.u) * 0.5, v: (P4.v + Q3.v) * 0.5 + 0.015 }, Q3, 10);
+        const eQ3P3 = sampleQuadUV(Q3, { u: (Q3.u + P3.u) * 0.5 - 0.01, v: (Q3.v + P3.v) * 0.5 + 0.015 }, P3, 10);
+        const eQ2P2 = sampleQuadUV(Q2, { u: (Q2.u + P2.u) * 0.5 + 0.005, v: (Q2.v + P2.v) * 0.5 + 0.015 }, P2, 10);
+
+        const eP0Q4 = swapP(eP0Q0);
+        const eQ4P4 = swapP(eQ0P1);
+        const eP1Q1 = swapP(eP4Q3);
+        const eQ1P2 = swapP(eQ3P3);
+        const eQ2P3 = swapP(eQ2P2);
+
+        const cut0    = [{ u: 0, v: P0.v }, ...eP0Q0, ...eQ0P1.slice(1), { u: 1.0, v: P1.v }];
+        const redSlit = [...eQ2P2, { u: 1.0, v: P2.v }];
+        const cut1    = [{ u: 0, v: P4.v }, ...eP4Q3, ...eQ3P3.slice(1), { u: 1.0, v: P3.v }];
+
+        cutsL = [cut0, redSlit, cut1];
+        cutsR = [swapP(cut0), swapP(redSlit), swapP(cut1)];
+        star3Edges = { P0, Q0, P1, Q1, P2, Q2, P3, Q3, P4, Q4, eP0Q0, eQ0P1, eP1Q1, eQ1P2, eQ2P2, eQ2P3, eP4Q3, eQ3P3, eP0Q4, eQ4P4 };
+        const starOuter = [
+          ...eP0Q0, ...eQ0P1.slice(1), ...eP1Q1.slice(1), ...eQ1P2.slice(1),
+          ...eQ2P2.slice(0, -1).reverse(), ...eQ2P3.slice(1),
+          ...eQ3P3.slice(0, -1).reverse(), ...eP4Q3.slice(0, -1).reverse(),
+          ...eQ4P4.slice(0, -1).reverse(), ...eP0Q4.slice(1, -1).reverse()
+        ];
+        groups = [{ outerUV: starOuter, holesUV: [], rawMaskLoops: [] }];
+        anchorHandles = [
+          { key: 'T', label: 'T', u: P0.u, v: P0.v, groupIdx: 0 },
+          { key: 'R', label: 'R', u: P1.u, v: P1.v, groupIdx: 0 },
+          { key: 'B', label: 'B', u: P2.u, v: P2.v, groupIdx: 0 }
+        ];
+
+      } else if (diecutKind === 'hex4') {
+        const margin = clamp(cp.margin ?? 0.125, 0.06, 0.20);
+        const maxR = Math.min(0.47, (0.5 - margin) * 1.18);
+        const rOut = clamp((cp.rOut ?? 0.44) * scale, 0.22, maxR);
+        const rInRatio = clamp(cp.rInRatio ?? (1 / Math.sqrt(3)), 0.35, 0.78);
+        const rIn = rOut * rInRatio;
+        const hexPts = [];
+        for (let i = 0; i < 12; i++) {
+          const rad = (i % 2 === 0) ? rOut : rIn;
+          const ang = -Math.PI / 2 + (i * Math.PI) / 6;
+          hexPts.push(dxdyToUV(Math.cos(ang) * rad, Math.sin(ang) * rad));
+        }
+        const leftChain  = [hexPts[0], hexPts[11], hexPts[10], hexPts[9], hexPts[8], hexPts[7], hexPts[6]];
+        const rightChain = [hexPts[0], hexPts[1], hexPts[2], hexPts[3], hexPts[4], hexPts[5], hexPts[6]];
+        const mainL = [{ u: 0, v: hexPts[0].v }, ...leftChain, { u: 1, v: hexPts[6].v }];
+        const mainR = [{ u: hexPts[0].u, v: 0 }, ...rightChain, { u: hexPts[6].u, v: 1 }];
+        cutsL = [[{ u: 0, v: margin }, { u: 1, v: margin }], mainL, [{ u: 0, v: 1 - margin }, { u: 1, v: 1 - margin }]];
+        cutsR = [[{ u: margin, v: 0 }, { u: margin, v: 1 }], mainR, [{ u: 1 - margin, v: 0 }, { u: 1 - margin, v: 1 }]];
+        pinchT = { u: hexPts[0].u, v: hexPts[0].v };
+        pinchCell = { i: 1, j: 1 };
+        groups = [{ outerUV: hexPts, holesUV: [], rawMaskLoops: [] }];
+        anchorHandles = [
+          { key: 'T', label: 'T', u: hexPts[0].u, v: hexPts[0].v, groupIdx: 0 },
+          { key: 'Q', label: 'Q', u: hexPts[1].u, v: hexPts[1].v, groupIdx: 0 },
+          { key: 'M', label: 'M', u: margin, v: margin, groupIdx: 0 }
+        ];
+
+      } else if (diecutKind === 'nine4') {
+        outerBumps = true;
+        exactFoldJoin = true;
+        const archR = clamp((cp.archR ?? 0.125) * scale, 0.065, 0.145);
+        bumpR = archR;
+        const sampleEllipArch = (cu, cv, rU, rV, dirV, steps = 18) => {
+          const pts = [];
+          for (let i = 0; i <= steps; i++) {
+            const th = (Math.PI * i) / steps;
+            pts.push({ u: cu - rU * Math.cos(th), v: cv + dirV * rV * Math.sin(th) });
+          }
+          return pts;
+        };
+        const c0 = [{ u: 0, v: 0.25 }, ...sampleEllipArch(0.375, 0.25, 0.125, archR, -1, 18), { u: 0.75, v: 0.25 }, ...sampleEllipArch(0.875, 0.25, 0.125, archR, -1, 18)];
+        const c1 = [...sampleEllipArch(0.125, 0.50, 0.125, archR, -1, 18), { u: 0.50, v: 0.50 }, ...sampleEllipArch(0.625, 0.50, 0.125, archR, -1, 18), { u: 1, v: 0.50 }];
+        const c2 = [{ u: 0, v: 0.75 }, ...sampleEllipArch(0.375, 0.75, 0.125, archR, -1, 18), { u: 0.75, v: 0.75 }, ...sampleEllipArch(0.875, 0.75, 0.125, archR, -1, 18)];
+        cutsL = [c0, c1, c2];
+        cutsR = [swapP(c0), swapP(c1), swapP(c2)];
+
+        const heartCells = [[0, 0], [0, 2], [1, 1], [2, 0], [1, 3], [2, 2], [3, 1], [3, 3]];
+        groups = heartCells.map(([ci, cj]) => {
+          const u0 = ci * 0.25, v0 = cj * 0.25;
+          const archRPts = sampleEllipArch(u0 + 0.125, v0, 0.125, archR, -1, 12);
+          const archLPts = sampleEllipArch(v0 + 0.125, u0, 0.125, archR, -1, 12).map(p => ({ u: p.v, v: p.u }));
+          return { outerUV: [...archRPts, { u: u0 + 0.25, v: v0 + 0.25 }, ...archLPts.slice().reverse()], holesUV: [], rawMaskLoops: [] };
+        });
+        anchorHandles = [
+          { key: 'A', label: 'A', u: 0.375, v: 0.25 - archR, groupIdx: 0 }
+        ];
+      }
+
+      const maskLoops = groups.map(g => g.outerUV.map(p => uvToMask(p.u, p.v)));
+      const pathD = loopsToSvgD(maskLoops);
+
+      return {
+        isAnalytical: true,
+        diecutKind,
+        outerBumps,
+        bumpR,
+        danishM,
+        exactFoldJoin,
+        star3Edges,
+        groups,
+        allHolesUV: [],
+        cutsL, cutsR,
+        anchorHandles,
+        fgCellParity,
+        outerSheet,
+        pinchT,
+        pinchB,
+        pinchCell,
+        anyRayBlocked: false,
+        finalMask: null,
+        origPathD: pathD,
+        finalPathD: pathD
+      };
+    }
+
+    function buildFaceGeometry(face) {
+      if (face.sourceType === 'diecut') {
+        return buildAnalyticalDiecut(face);
+      }
+
+      // Official π / Σ die-cuts
+      const origMask = rasterizeOfficialSymbol(face);
+      const finalMask = applyFillet(origMask, 1);
+      const g = extractOuterAndHolesUV(finalMask);
+      const anc = find2AnchorsUV(g.outerUV, finalMask, face.customAnchors.T, face.customAnchors.B);
+      const sp = splitContour2(g.outerUV, anc.T, anc.B);
+      const mainL = [{ u: 0, v: anc.T.v }, ...sp.chainLeft, { u: 1, v: anc.B.v }];
+      const mainR = [{ u: anc.T.u, v: 0 }, ...sp.chainRight, { u: anc.B.u, v: 1 }];
+      const anchorHandles = [
+        { key: 'T', label: 'T', u: anc.T.u, v: anc.T.v, groupIdx: 0 },
+        { key: 'B', label: 'B', u: anc.B.u, v: anc.B.v, groupIdx: 0 }
+      ];
+
+      let anyRayBlocked = false;
+      if (rayHitsMaskUV(finalMask, 0, anc.T.v, anc.T.u, anc.T.v) || rayHitsMaskUV(finalMask, anc.T.u, 0, anc.T.u, anc.T.v)) anyRayBlocked = true;
+      if (rayHitsMaskUV(finalMask, anc.B.u, anc.B.v, 1, anc.B.v) || rayHitsMaskUV(finalMask, anc.B.u, anc.B.v, anc.B.u, 1)) anyRayBlocked = true;
+
+      const fgCellParity = 0;
+      const outerSheet = (fgCellParity === (state.swapOrder ? 1 : 0)) ? 1 : 2;
+      const origLoops = extractContours(origMask, MRES, MRES).map(l => rdpClosed(l, 1.1)).filter(l => l.length >= 3);
+
+      return {
+        isAnalytical: false,
+        outerBumps: false,
+        bumpR: 0.125,
+        groups: [g],
+        allHolesUV: g.holesUV,
+        cutsL: [mainL],
+        cutsR: [mainR],
+        anchorHandles,
+        fgCellParity,
+        outerSheet,
+        pinchT: anc.T,
+        pinchB: null,
+        pinchCell: null,
+        anyRayBlocked,
+        finalMask,
+        origPathD: loopsToSvgD(origLoops),
+        finalPathD: loopsToSvgD(g.rawMaskLoops)
+      };
+    }
+
+    // =========================================================================
+    // 5. EXACT 3D RIGID-BODY DOUBLE-LAYER UNFOLDING & INTERSECTION GUARD
+    // =========================================================================
+    function trimFinalRayOnly(pts, xLimit, isLeftHalf) {
+      if (pts.length < 2) return pts.slice();
+      const out = pts.slice();
+      const last = out[out.length - 1];
+      const prev = out[out.length - 2];
+      const clampedLimit = isLeftHalf ? Math.max(prev.x, xLimit) : Math.min(prev.x, xLimit);
+      if (isLeftHalf && last.x > clampedLimit) {
+        const t = (clampedLimit - prev.x) / (last.x - prev.x || 1e-9);
+        out[out.length - 1] = { x: clampedLimit, y: prev.y + (last.y - prev.y) * t };
+      } else if (!isLeftHalf && last.x < clampedLimit) {
+        const t = (clampedLimit - prev.x) / (last.x - prev.x || 1e-9);
+        out[out.length - 1] = { x: clampedLimit, y: prev.y + (last.y - prev.y) * t };
+      }
+      return out;
+    }
+
+    function enforceMonotonicY(arr, minSep = 0.06) {
+      const out = arr.slice();
+      out[0] = Math.max(0.04, Math.min(0.96 - minSep * (out.length - 1), out[0]));
+      for (let i = 1; i < out.length; i++) if (out[i] < out[i - 1] + minSep) out[i] = out[i - 1] + minSep;
+      if (out[out.length - 1] > 0.96) {
+        out[out.length - 1] = 0.96;
+        for (let i = out.length - 2; i >= 0; i--) if (out[i] > out[i + 1] - minSep) out[i] = out[i + 1] - minSep;
+      }
+      return out;
+    }
+
+    function safeOvershoot(t) {
+      const extNorm = state.overshootMM / Math.max(20, state.sizeMM);
+      if (extNorm <= 0) return 0;
+      const dy = t - 0.5;
+      const maxSafe = Math.max(0, Math.sqrt(Math.max(0, 0.25 - dy * dy)) - 0.03);
+      return Math.min(extNorm, maxSafe);
+    }
+
+    function applyOvershootDouble(pts) {
+      if (pts.length < 2 || state.overshootMM <= 0) return pts;
+      const out = pts.map(p => ({ ...p }));
+      const first = out[0];
+      if (first.x <= 0.005) {
+        const ext = safeOvershoot(first.y);
+        if (ext > 0) out.unshift({ x: -ext, y: first.y });
+      } else if (first.x >= 1.995) {
+        const ext = safeOvershoot(first.y);
+        if (ext > 0) out.unshift({ x: 2 + ext, y: first.y });
+      }
+      const last = out[out.length - 1];
+      if (last.x <= 0.005) {
+        const ext = safeOvershoot(last.y);
+        if (ext > 0) out.push({ x: -ext, y: last.y });
+      } else if (last.x >= 1.995) {
+        const ext = safeOvershoot(last.y);
+        if (ext > 0) out.push({ x: 2 + ext, y: last.y });
+      }
+      return out;
+    }
+
+    function applyOvershootSingle(pts) {
+      if (pts.length < 2 || state.overshootMM <= 0) return pts;
+      const out = pts.map(p => ({ ...p }));
+      const first = out[0];
+      if (first.y <= 0.005) {
+        const ext = safeOvershoot(first.x);
+        if (ext > 0) out.unshift({ x: first.x, y: -ext });
+      }
+      const last = out[out.length - 1];
+      if (last.y <= 0.005) {
+        const ext = safeOvershoot(last.x);
+        if (ext > 0) out.push({ x: last.x, y: -ext });
+      }
+      return out;
+    }
+
+    function buildSheetGeometry(which) {
+      const front = computed.front;
+      if (!front) return { cuts: [], holes: [] };
+      const mirrorX = (pt) => state.mirrorPrint ? { x: 2 - pt.x, y: pt.y } : pt;
+
+      if (state.structMode === 'single') {
+        const cuts = [], holes = [];
+        if (which === 'A') {
+          const map1 = p => ({ x: 1 - p.v, y: p.u });
+          for (const c of front.cutsL) cuts.push(applyOvershootSingle(c.map(map1)));
+          if (front.outerSheet === 1) for (const h of front.allHolesUV) holes.push(h.map(map1));
+        } else {
+          const map2 = p => ({ x: p.u, y: p.v });
+          for (const c of front.cutsR) cuts.push(applyOvershootSingle(c.map(map2)));
+          if (front.outerSheet === 2) for (const h of front.allHolesUV) holes.push(h.map(map2));
+        }
+        return { cuts, holes };
+      }
+
+      const leftCutsUV  = front.cutsL;
+      const rightCutsUV = front.cutsR;
+      const mapLeft  = p => ({ x: p.u, y: p.v });
+      const mapRight = p => ({ x: 2 - p.v, y: p.u });
+      const cuts = [], holes = [];
+
+      for (const c of leftCutsUV) {
+        if (c.reachesFold === false) cuts.push(applyOvershootDouble(c.map(mapLeft)).map(mirrorX));
+      }
+      for (const c of rightCutsUV) {
+        if (c.reachesFold === false) cuts.push(applyOvershootDouble(c.map(mapRight)).map(mirrorX));
+      }
+
+      const leftFoldCuts  = leftCutsUV.filter(c => c.reachesFold !== false);
+      const rightFoldCuts = rightCutsUV.filter(c => c.reachesFold !== false);
+      const M = Math.min(leftFoldCuts.length, rightFoldCuts.length);
+
+      if (M > 0) {
+        if (front.exactFoldJoin) {
+          for (let k = 0; k < M; k++) {
+            const lp = leftFoldCuts[k].map(mapLeft);
+            const rp = rightFoldCuts[k].map(mapRight);
+            const joined = [...lp, ...rp.slice(0, -1).reverse()];
+            cuts.push(applyOvershootDouble(joined).map(mirrorX));
+          }
+        } else {
+          const buf = state.foldBufPct / 100;
+          const lTrim = [], rTrim = [], rawY = [];
+          for (let k = 0; k < M; k++) {
+            const lp = trimFinalRayOnly(leftFoldCuts[k].map(mapLeft),   1 - buf, true);
+            const rp = trimFinalRayOnly(rightFoldCuts[k].map(mapRight), 1 + buf, false);
+            lTrim.push(lp);
+            rTrim.push(rp);
+            rawY.push((lp[lp.length - 1].y + rp[rp.length - 1].y) * 0.5);
+          }
+          const foldY = enforceMonotonicY(rawY, 0.06);
+          for (let k = 0; k < M; k++) {
+            const joined = [...lTrim[k], { x: 1, y: foldY[k] }, ...rTrim[k].slice().reverse()];
+            cuts.push(applyOvershootDouble(joined).map(mirrorX));
+          }
+        }
+      }
+
+      const sheetNum = (which === 'A') ? 1 : 2;
+      if (front.outerSheet === sheetNum) {
+        for (const h of front.allHolesUV) {
+          holes.push(h.map(mapLeft).map(mirrorX));
+          holes.push(h.map(mapRight).map(mirrorX));
+        }
+      }
+      return { cuts, holes };
+    }
+
+    function segIntersect(a, b, c, d) {
+      const rX = b.x - a.x, rY = b.y - a.y, sX = d.x - c.x, sY = d.y - c.y;
+      const denom = rX * sY - rY * sX;
+      if (Math.abs(denom) < 1e-10) return null;
+      const qpX = c.x - a.x, qpY = c.y - a.y;
+      const t = (qpX * sY - qpY * sX) / denom;
+      const u = (qpX * rY - qpY * rX) / denom;
+      const eps = 1e-4;
+      if (t > eps && t < 1 - eps && u > eps && u < 1 - eps) return { x: a.x + t * rX, y: a.y + t * rY };
+      return null;
+    }
+
+    function validateSheetGeometry(sheet) {
+      const pts = [];
+      const cuts = sheet.cuts;
+      for (let k = 0; k < cuts.length; k++) {
+        const c = cuts[k];
+        for (let i = 0; i < c.length - 1; i++) {
+          for (let j = i + 2; j < c.length - 1; j++) {
+            const h = segIntersect(c[i], c[i + 1], c[j], c[j + 1]);
+            if (h) pts.push(h);
+          }
+        }
+      }
+      for (let a = 0; a < cuts.length; a++) {
+        for (let b = a + 1; b < cuts.length; b++) {
+          const pA = cuts[a], pB = cuts[b];
+          for (let i = 0; i < pA.length - 1; i++) {
+            for (let j = 0; j < pB.length - 1; j++) {
+              const h = segIntersect(pA[i], pA[i + 1], pB[j], pB[j + 1]);
+              if (h) pts.push(h);
+            }
+          }
+        }
+      }
+      return { count: pts.length, points: pts };
+    }
+
+    // =========================================================================
+    // 6. 6-STAGE PEDAGOGICAL TEACHING ANIMATION THEATER
+    // =========================================================================
+    function polylineLength(pts) {
+      let len = 0;
+      for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y);
+      return Math.max(0.5, len);
+    }
+
+    function pointAlongPolyline(pts, frac) {
+      const total = polylineLength(pts);
+      const target = Math.max(0, Math.min(1, frac)) * total;
+      let acc = 0;
+      for (let i = 1; i < pts.length; i++) {
+        const seg = Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y);
+        if (acc + seg >= target || i === pts.length - 1) {
+          const t = seg > 1e-6 ? Math.max(0, Math.min(1, (target - acc) / seg)) : 0;
+          return { x: pts[i - 1].x + (pts[i].x - pts[i - 1].x) * t, y: pts[i - 1].y + (pts[i].y - pts[i - 1].y) * t };
+        }
+        acc += seg;
+      }
+      return pts[pts.length - 1];
+    }
+
+    function ptsToD(pts, closed = false) {
+      return pts.map((p, i) => `${i === 0 ? 'M' : 'L'}${p.x.toFixed(2)},${p.y.toFixed(2)}`).join(' ') + (closed ? ' Z' : '');
+    }
+
+    function buildClosedRegions(data, cx, topY, S, colLeftLobe, colRightLobe, leftLobeIsOuter, uid) {
+      const T = uvToScreen(0, 0, cx, topY, S);
+      const Lv = uvToScreen(0, 1, cx, topY, S);
+      const Rv = uvToScreen(1, 0, cx, topY, S);
+      const Rlobe = S / 2;
+      const lobeLD = `M ${Lv.x.toFixed(2)} ${Lv.y.toFixed(2)} A ${Rlobe.toFixed(2)} ${Rlobe.toFixed(2)} 0 0 1 ${T.x.toFixed(2)} ${T.y.toFixed(2)} Z`;
+      const lobeRD = `M ${T.x.toFixed(2)} ${T.y.toFixed(2)} A ${Rlobe.toFixed(2)} ${Rlobe.toFixed(2)} 0 0 1 ${Rv.x.toFixed(2)} ${Rv.y.toFixed(2)} Z`;
+
+      const leftParity = leftLobeIsOuter ? data.fgCellParity : (1 - data.fgCellParity);
+
+      const lobes = [
+        {
+          id: 'lobeL', label: '左上半圓', owner: '左半圓紙片', isLobe: true,
+          cx: (Lv.x + T.x) * 0.5 - Rlobe * 0.45, cy: (Lv.y + T.y) * 0.5 - Rlobe * 0.45,
+          boundHoles: [],
+          render: (op, glow) => `<path d="${lobeLD}" fill="${colLeftLobe}" opacity="${op}" ${glow ? 'stroke="#f59e0b" stroke-width="2.6"' : 'stroke="rgba(0,0,0,0.12)" stroke-width="0.7"'} />`
+        },
+        {
+          id: 'lobeR', label: '右上半圓', owner: '右半圓紙片', isLobe: true,
+          cx: (Rv.x + T.x) * 0.5 + Rlobe * 0.45, cy: (Rv.y + T.y) * 0.5 - Rlobe * 0.45,
+          boundHoles: [],
+          render: (op, glow) => `<path d="${lobeRD}" fill="${colRightLobe}" opacity="${op}" ${glow ? 'stroke="#f59e0b" stroke-width="2.6"' : 'stroke="rgba(0,0,0,0.12)" stroke-width="0.7"'} />`
+        }
+      ];
+
+      // Special exact analytical closed regions for Danish Heart (dynamic danishM)
+      if (data.isAnalytical && data.diecutKind === 'danish') {
+        const m = data.danishM ?? 0.27;
+        const mEnd = 1 - m;
+        const step = (mEnd - m) / 3;
+        const halfInner = 0.5 - m;
+        const g = [0.00, m, m + step, m + step * 2, mEnd, 1.00];
+        const rectPoly = (u0, u1, v0, v1) => [
+          uvToScreen(u0, v0, cx, topY, S), uvToScreen(u1, v0, cx, topY, S),
+          uvToScreen(u1, v1, cx, topY, S), uvToScreen(u0, v1, cx, topY, S)
+        ];
+        const addCell = (id, label, parity, rowI, colJ, layer, polyPts) => {
+          const isLeftTop = (parity === leftParity);
+          const fill = isLeftTop ? colLeftLobe : colRightLobe;
+          const owner = isLeftTop ? '左半圓紙片' : '右半圓紙片';
+          const d = ptsToD(polyPts, true);
+          const ccx = polyPts.reduce((s, p) => s + p.x, 0) / polyPts.length;
+          const ccy = polyPts.reduce((s, p) => s + p.y, 0) / polyPts.length;
+          return {
+            id, label, owner, isLobe: false, isForeground: parity === data.fgCellParity,
+            rowI, colJ, layer, cx: ccx, cy: ccy, boundHoles: [],
+            render: (op, glow) => `<path d="${d}" fill="${fill}" opacity="${op}" ${glow ? 'stroke="#f59e0b" stroke-width="2.4"' : 'stroke="rgba(0,0,0,0.06)" stroke-width="0.4"'} />`
+          };
+        };
+
+        const cells = [];
+        cells.push(addCell('d_0_0', '頂部菱格（最上方）', 0, 0, 0, 0, rectPoly(g[0], g[1], g[0], g[1])));
+        cells.push(addCell('d_0_4', '左側外角', 0, 0, 4, 4, rectPoly(g[0], g[1], g[4], g[5])));
+        cells.push(addCell('d_4_0', '右側外角', 0, 4, 0, 4, rectPoly(g[4], g[5], g[0], g[1])));
+        cells.push(addCell('d_4_4', '底部菱格（最下方）', 0, 4, 4, 8, rectPoly(g[4], g[5], g[4], g[5])));
+
+        const archRUV = sampleSemiArchUV(0.50, m, halfInner, -1, 28);
+        cells.push(addCell('d_heartR', '內心右半圓', 0, 1.4, 0.6, 2.0, archRUV.map(p => uvToScreen(p.u, p.v, cx, topY, S))));
+        const cFrameRUV = [{ u: m, v: 0 }, { u: mEnd, v: 0 }, { u: mEnd, v: m }, ...archRUV.slice().reverse()];
+        cells.push(addCell('d_frameR', '右上C形外框', 1, 2.0, 0.0, 1.5, cFrameRUV.map(p => uvToScreen(p.u, p.v, cx, topY, S))));
+
+        const archLUV = archRUV.map(p => ({ u: p.v, v: p.u }));
+        cells.push(addCell('d_heartL', '內心左半圓', 0, 0.6, 1.4, 2.0, archLUV.map(p => uvToScreen(p.u, p.v, cx, topY, S))));
+        const cFrameLUV = [{ u: 0, v: m }, { u: 0, v: mEnd }, { u: m, v: mEnd }, ...archLUV.slice().reverse()];
+        cells.push(addCell('d_frameL', '左上C形外框', 1, 0.0, 2.0, 1.5, cFrameLUV.map(p => uvToScreen(p.u, p.v, cx, topY, S))));
+
+        for (let i = 1; i <= 3; i++) {
+          for (let j = 1; j <= 3; j++) {
+            cells.push(addCell(`d_${i}_${j}`, `內心格 (${i},${j})`, (i + j) % 2, i, j, i + j, rectPoly(g[i], g[i + 1], g[j], g[j + 1])));
+          }
+        }
+        for (let i = 1; i <= 3; i++) {
+          cells.push(addCell(`d_${i}_4`, `左下條 (${i})`, (i + 4) % 2, i, 4, i + 4, rectPoly(g[i], g[i + 1], g[4], g[5])));
+        }
+        for (let j = 1; j <= 3; j++) {
+          cells.push(addCell(`d_4_${j}`, `右下條 (${j})`, (4 + j) % 2, 4, j, 4 + j, rectPoly(g[4], g[5], g[j], g[j + 1])));
+        }
+
+        const order = state.colorOrder;
+        if (order === 'lr') cells.sort((a, b) => (a.rowI - b.rowI) || (a.colJ - b.colJ));
+        else if (order === 'rl') cells.sort((a, b) => (a.colJ - b.colJ) || (a.rowI - b.rowI));
+        else cells.sort((a, b) => (a.layer - b.layer) || (a.cx - b.cx));
+        cells.forEach((c, idx) => { c.weaveNum = idx + 1; });
+
+        return { defs: '', orderedRegions: [...lobes, ...cells], totalCells: cells.length };
+      }
+
+      // Special exact analytical closed regions for 3×3 Star Variant
+      if (data.isAnalytical && data.diecutKind === 'star3' && data.star3Edges) {
+        const { P0, P1, P2, P3, P4, eP0Q0, eQ0P1, eP1Q1, eQ1P2, eQ2P2, eQ2P3, eP4Q3, eQ3P3, eP0Q4, eQ4P4 } = data.star3Edges;
+        const mk = (id, label, parity, rowI, colJ, layer, uvPts, customCtrUV = null) => {
+          const isLeftTop = (parity === leftParity);
+          const fill = isLeftTop ? colLeftLobe : colRightLobe;
+          const owner = isLeftTop ? '左半圓紙片' : '右半圓紙片';
+          const pts = uvPts.map(p => uvToScreen(p.u, p.v, cx, topY, S));
+          const d = ptsToD(pts, true);
+          let ccx, ccy;
+          if (customCtrUV) {
+            const sc = uvToScreen(customCtrUV.u, customCtrUV.v, cx, topY, S);
+            ccx = sc.x; ccy = sc.y;
+          } else {
+            ccx = pts.reduce((s, p) => s + p.x, 0) / pts.length;
+            ccy = pts.reduce((s, p) => s + p.y, 0) / pts.length;
+          }
+          return {
+            id, label, owner, isLobe: false, isForeground: parity === data.fgCellParity,
+            rowI, colJ, layer, cx: ccx, cy: ccy, boundHoles: [],
+            render: (op, glow) => `<path d="${d}" fill="${fill}" opacity="${op}" ${glow ? 'stroke="#f59e0b" stroke-width="2.4"' : 'stroke="rgba(0,0,0,0.06)" stroke-width="0.4"'} />`
+          };
+        };
+        const starOuter = [
+          ...eP0Q0, ...eQ0P1.slice(1), ...eP1Q1.slice(1), ...eQ1P2.slice(1),
+          ...eQ2P2.slice(0, -1).reverse(), ...eQ2P3.slice(1),
+          ...eQ3P3.slice(0, -1).reverse(), ...eP4Q3.slice(0, -1).reverse(),
+          ...eQ4P4.slice(0, -1).reverse(), ...eP0Q4.slice(1, -1).reverse()
+        ];
+        const cells = [
+          mk('s3_top',      '頂部菱格（最上方）', 0, 0, 0, 0, [{ u: 0, v: 0 }, { u: P0.u, v: 0 }, P0, { u: 0, v: P0.v }], { u: P0.u * 0.5, v: P0.v * 0.5 }),
+          mk('s3_ul',       '左上背景區',         1, 0, 1, 1, [{ u: 0, v: P0.v }, ...eP0Q4, ...eQ4P4.slice(1), { u: 0, v: P4.v }], { u: 0.14, v: 0.46 }),
+          mk('s3_ur',       '右上背景區',         1, 1, 0, 1, [{ u: P0.u, v: 0 }, { u: P1.u, v: 0 }, ...eQ0P1.slice().reverse(), ...eP0Q0.slice(0, -1).reverse()], { u: 0.46, v: 0.14 }),
+          mk('s3_leftbar',  '左側邊格',           0, 0, 2, 2, [{ u: 0, v: P4.v }, P4, { u: P4.u, v: 1 }, { u: 0, v: 1 }], { u: P4.u * 0.5, v: (P4.v + 1) * 0.5 }),
+          mk('s3_star',     '中央五角星',         0, 1, 1, 2, starOuter, { u: 0.51, v: 0.51 }),
+          mk('s3_rightbar', '右側邊格',           0, 2, 0, 2, [{ u: P1.u, v: 0 }, { u: 1, v: 0 }, { u: 1, v: P1.v }, P1], { u: (P1.u + 1) * 0.5, v: P1.v * 0.5 }),
+          mk('s3_ll',       '左下背景區',         1, 1, 2, 3, [{ u: P4.u, v: 1 }, ...eP4Q3, ...eQ3P3.slice(1), { u: P3.u, v: 1 }], { u: 0.34, v: 0.84 }),
+          mk('s3_lr',       '右下背景區',         1, 2, 1, 3, [{ u: 1, v: P1.v }, { u: 1, v: P2.v }, ...eQ1P2.slice().reverse(), ...eP1Q1.slice(0, -1).reverse()], { u: 0.84, v: 0.34 }),
+          mk('s3_midbot',   '星腳中央三角',       1, 2, 2, 4, [...eQ2P2, { u: P2.u, v: P3.v }, ...eQ2P3.slice().reverse()], { u: 0.76, v: 0.76 }),
+          mk('s3_blbar',    '左下細條',           0, 2, 3, 5, [P3, { u: P2.u, v: P3.v }, { u: P2.u, v: 1 }, { u: P3.u, v: 1 }], { u: (P3.u + P2.u) * 0.5, v: (P3.v + 1) * 0.5 }),
+          mk('s3_brbar',    '右下細條',           0, 3, 2, 5, [P2, { u: 1, v: P2.v }, { u: 1, v: P3.v }, { u: P2.u, v: P3.v }], { u: (P2.u + 1) * 0.5, v: (P2.v + P3.v) * 0.5 }),
+          mk('s3_bot',      '底部菱格（最下方）', 1, 3, 3, 6, [{ u: P2.u, v: P3.v }, { u: 1, v: P3.v }, { u: 1, v: 1 }, { u: P2.u, v: 1 }], { u: (P2.u + 1) * 0.5, v: (P3.v + 1) * 0.5 })
+        ];
+        const order = state.colorOrder;
+        if (order === 'lr') cells.sort((a, b) => (a.rowI - b.rowI) || (a.colJ - b.colJ));
+        else if (order === 'rl') cells.sort((a, b) => (a.colJ - b.colJ) || (a.rowI - b.rowI));
+        else cells.sort((a, b) => (a.layer - b.layer) || (a.cx - b.cx));
+        cells.forEach((c, idx) => { c.weaveNum = idx + 1; });
+        return { defs: '', orderedRegions: [...lobes, ...cells], totalCells: cells.length };
+      }
+
+      const N = data.cutsL.length + 1;
+      const bR = data.bumpR ?? 0.125;
+      const sampleBumpArch = (cu, cv, dirV) => {
+        const pts = [];
+        for (let i = 0; i <= 18; i++) {
+          const th = (Math.PI * i) / 18;
+          pts.push({ u: cu - 0.125 * Math.cos(th), v: cv + dirV * bR * Math.sin(th) });
+        }
+        return pts;
+      };
+      const topEdgeL = data.outerBumps
+        ? [...sampleBumpArch(0.125, 0, -1), { u: 0.5, v: 0 }, ...sampleBumpArch(0.625, 0, -1), { u: 1, v: 0 }]
+        : [{ u: 0, v: 0 }, { u: 1, v: 0 }];
+      const topEdgeR = data.outerBumps
+        ? topEdgeL.map(p => ({ u: p.v, v: p.u }))
+        : [{ u: 0, v: 0 }, { u: 0, v: 1 }];
+      const boundsL = [topEdgeL, ...data.cutsL, [{ u: 0, v: 1 }, { u: 1, v: 1 }]];
+      const boundsR = [topEdgeR, ...data.cutsR, [{ u: 1, v: 0 }, { u: 1, v: 1 }]];
+
+      let defs = '';
+      const stripsL = [], stripsR = [];
+      for (let j = 0; j < N; j++) {
+        let uvPoly;
+        if (data.outerBumps) {
+          const topB = [{ u: -0.18, v: boundsL[j][0].v }, ...boundsL[j]];
+          const botB = [{ u: -0.18, v: boundsL[j + 1][0].v }, ...boundsL[j + 1]];
+          uvPoly = [...topB, ...botB.slice().reverse()];
+        } else {
+          uvPoly = [...boundsL[j], ...boundsL[j + 1].slice().reverse()];
+        }
+        const pts = uvPoly.map(p => uvToScreen(p.u, p.v, cx, topY, S));
+        const d = ptsToD(pts, true);
+        stripsL.push({ d, pts });
+        defs += `<clipPath id="${uid}_L${j}"><path d="${d}" /></clipPath>`;
+      }
+      for (let i = 0; i < N; i++) {
+        let uvPoly;
+        if (data.outerBumps) {
+          const leftB = [{ u: boundsR[i][0].u, v: -0.18 }, ...boundsR[i]];
+          const rightB = [{ u: boundsR[i + 1][0].u, v: -0.18 }, ...boundsR[i + 1]];
+          uvPoly = [...leftB, ...rightB.slice().reverse()];
+        } else {
+          uvPoly = [...boundsR[i], ...boundsR[i + 1].slice().reverse()];
+        }
+        const pts = uvPoly.map(p => uvToScreen(p.u, p.v, cx, topY, S));
+        const d = ptsToD(pts, true);
+        stripsR.push({ d, pts });
+        defs += `<clipPath id="${uid}_R${i}"><path d="${d}" /></clipPath>`;
+      }
+
+      const pinchI = data.pinchCell ? data.pinchCell.i : 0;
+      const pinchJ = data.pinchCell ? data.pinchCell.j : 0;
+      const cells = [];
+      for (let j = 0; j < N; j++) {
+        for (let i = 0; i < N; i++) {
+          const isLeftTop = (((i + j) % 2) === leftParity);
+          const isForeground = (((i + j) % 2) === data.fgCellParity);
+          const fill = isLeftTop ? colLeftLobe : colRightLobe;
+          const owner = isLeftTop ? '左半圓紙片' : '右半圓紙片';
+          let cu = (i + 0.5) / N, cv = (j + 0.5) / N;
+          if (N === 2 && data.pinchB && i === 1 && j === 1) {
+            cu = (data.pinchB.u + 1) * 0.5;
+            cv = (data.pinchB.v + 1) * 0.5;
+          } else if (data.isAnalytical && (data.diecutKind === 'tree3' || data.diecutKind === 'angel3')) {
+            const u0 = (i === 0) ? 0 : data.cutsR[i - 1][0].u;
+            const u1 = (i === N - 1) ? 1 : data.cutsR[i][data.cutsR[i].length - 1].u;
+            const v0 = (j === 0) ? 0 : data.cutsL[j - 1][0].v;
+            const v1 = (j === N - 1) ? 1 : data.cutsL[j][data.cutsL[j].length - 1].v;
+            if (i === 0 && j === 0) { cu = data.cutsR[0][0].u * 0.5; cv = data.cutsL[0][0].v * 0.5; }
+            else if (i === N - 1 && j === N - 1) { cu = (data.cutsR[N - 2][data.cutsR[N - 2].length - 1].u + 1) * 0.5; cv = (data.cutsL[N - 2][data.cutsL[N - 2].length - 1].v + 1) * 0.5; }
+            else if (i === 0 && j === N - 1) { cu = data.cutsR[0][data.cutsR[0].length - 1].u * 0.5; cv = (data.cutsL[N - 2][0].v + 1) * 0.5; }
+            else if (i === N - 1 && j === 0) { cu = (data.cutsR[N - 2][0].u + 1) * 0.5; cv = data.cutsL[0][data.cutsL[0].length - 1].v * 0.5; }
+            else { cu = (u0 + u1) * 0.5; cv = (v0 + v1) * 0.5; }
+          }
+          const ctr = uvToScreen(cu, cv, cx, topY, S);
+
+          if (data.pinchT && i === pinchI && j === pinchJ && data.groups.length > 0) {
+            const pT = uvToScreen(data.pinchT.u, data.pinchT.v, cx, topY, S);
+            defs += `<clipPath id="${uid}_topDia"><rect x="0" y="0" width="340" height="${pT.y.toFixed(2)}" /></clipPath>`;
+            const outerD = data.groups.map(g => ptsToD(g.outerUV.map(p => uvToScreen(p.u, p.v, cx, topY, S)), true)).join(' ');
+            const midUV = data.pinchB ? (data.pinchT.u + data.pinchB.u) * 0.5 : 0.5;
+            const pCtr = uvToScreen(midUV, midUV, cx, topY, S);
+            const topEdgePt = uvToScreen(pinchI === 0 ? 0 : 0.125, pinchJ === 0 ? 0 : 0.125, cx, topY, S);
+
+            cells.push({
+              id: `cell_${i}_${j}_top`, label: pinchI === 0 ? '頂部菱格（最上方）' : '內框上方菱格', owner, isLobe: false, isForeground: false,
+              rowI: i, colJ: j, layer: i + j,
+              cx: pT.x, cy: (topEdgePt.y + pT.y) * 0.5,
+              boundHoles: [],
+              render: (op, glow) => `<g clip-path="url(#${uid}_topDia)"><path d="${stripsR[i].d}" clip-path="url(#${uid}_L${j})" fill="${fill}" opacity="${op}" ${glow ? 'stroke="#f59e0b" stroke-width="2.4"' : ''} /></g>`
+            });
+            cells.push({
+              id: `cell_${i}_${j}_glyph`, label: '中央主體圖案', owner, isLobe: false, isForeground: true,
+              rowI: i + 0.5, colJ: j + 0.5, layer: i + j + 1,
+              cx: pCtr.x, cy: pCtr.y,
+              boundHoles: [],
+              render: (op, glow) => `<path d="${outerD}" fill="${fill}" opacity="${op}" ${glow ? 'stroke="#f59e0b" stroke-width="2.8"' : ''} />`
+            });
+          } else {
+            const posHint = (i === 0 && j === 0) ? '（最上方）' : ((i === N - 1 && j === N - 1) ? '（最下方）' : '');
+            cells.push({
+              id: `cell_${i}_${j}`, label: `編織格 (${i + 1},${j + 1})${posHint}`, owner, isLobe: false, isForeground,
+              rowI: i, colJ: j, layer: i + j,
+              cx: ctr.x, cy: ctr.y,
+              boundHoles: [],
+              render: (op, glow) => `<path d="${stripsR[i].d}" clip-path="url(#${uid}_L${j})" fill="${fill}" opacity="${op}" ${glow ? 'stroke="#f59e0b" stroke-width="2.4"' : ''} />`
+            });
+          }
+        }
+      }
+
+      const order = state.colorOrder;
+      if (order === 'lr') cells.sort((a, b) => (a.rowI - b.rowI) || (a.colJ - b.colJ));
+      else if (order === 'rl') cells.sort((a, b) => (a.colJ - b.colJ) || (a.rowI - b.rowI));
+      else cells.sort((a, b) => (a.layer - b.layer) || (a.cx - b.cx));
+      cells.forEach((c, idx) => { c.weaveNum = idx + 1; });
+
+      return { defs, orderedRegions: [...lobes, ...cells], totalCells: cells.length };
+    }
+
+    function buildTheaterSVG() {
+      const data = computed.front;
+      if (!data) return { svg: '', caption: '載入中...', totalRegions: 1 };
+
+      const colLeftLobe  = state.colorA;
+      const colRightLobe = state.colorB;
+      const leftLobeIsOuter = (data.outerSheet === 1);
+
+      const cx = 170, topY = 74, S = 148;
+      const Rlobe = S / 2;
+      const T = uvToScreen(0, 0, cx, topY, S);
+      const Rv = uvToScreen(1, 0, cx, topY, S);
+      const B = uvToScreen(1, 1, cx, topY, S);
+      const Lv = uvToScreen(0, 1, cx, topY, S);
+      const uid = 'th';
+
+      let tAOutlineD, tAOutlineLen, tBOutlineD, tBOutlineLen;
+      if (data.outerBumps) {
+        const bR = data.bumpR ?? 0.125;
+        const sBA = (cu, cv, dirV) => {
+          const pts = [];
+          for (let i = 0; i <= 18; i++) {
+            const th = (Math.PI * i) / 18;
+            pts.push({ u: cu - 0.125 * Math.cos(th), v: cv + dirV * bR * Math.sin(th) });
+          }
+          return pts;
+        };
+        const bumpL = [...sBA(0.125, 0, -1), { u: 0.5, v: 0 }, ...sBA(0.625, 0, -1), { u: 1, v: 0 }]
+          .map(p => uvToScreen(p.u, p.v, cx, topY, S));
+        const bumpR = [...sBA(0.125, 0, -1), { u: 0.5, v: 0 }, ...sBA(0.625, 0, -1), { u: 1, v: 0 }]
+          .map(p => uvToScreen(p.v, p.u, cx, topY, S));
+        tAOutlineD = `${ptsToD(bumpL, false)} L ${B.x.toFixed(2)} ${B.y.toFixed(2)} L ${Lv.x.toFixed(2)} ${Lv.y.toFixed(2)} A ${Rlobe.toFixed(2)} ${Rlobe.toFixed(2)} 0 0 1 ${T.x.toFixed(2)} ${T.y.toFixed(2)}`;
+        tAOutlineLen = polylineLength(bumpL) + S * 2 + Math.PI * Rlobe;
+        tBOutlineD = `M ${T.x.toFixed(2)} ${T.y.toFixed(2)} A ${Rlobe.toFixed(2)} ${Rlobe.toFixed(2)} 0 0 1 ${Rv.x.toFixed(2)} ${Rv.y.toFixed(2)} L ${B.x.toFixed(2)} ${B.y.toFixed(2)} ${bumpR.slice().reverse().map(p => `L ${p.x.toFixed(2)} ${p.y.toFixed(2)}`).join(' ')}`;
+        tBOutlineLen = polylineLength(bumpR) + S * 2 + Math.PI * Rlobe;
+      } else {
+        tAOutlineD = `M ${T.x.toFixed(2)} ${T.y.toFixed(2)} L ${Rv.x.toFixed(2)} ${Rv.y.toFixed(2)} L ${B.x.toFixed(2)} ${B.y.toFixed(2)} L ${Lv.x.toFixed(2)} ${Lv.y.toFixed(2)} A ${Rlobe.toFixed(2)} ${Rlobe.toFixed(2)} 0 0 1 ${T.x.toFixed(2)} ${T.y.toFixed(2)}`;
+        tAOutlineLen = S * 3 + Math.PI * Rlobe;
+        tBOutlineD = `M ${T.x.toFixed(2)} ${T.y.toFixed(2)} A ${Rlobe.toFixed(2)} ${Rlobe.toFixed(2)} 0 0 1 ${Rv.x.toFixed(2)} ${Rv.y.toFixed(2)} L ${B.x.toFixed(2)} ${B.y.toFixed(2)} L ${Lv.x.toFixed(2)} ${Lv.y.toFixed(2)} L ${T.x.toFixed(2)} ${T.y.toFixed(2)}`;
+        tBOutlineLen = S * 3 + Math.PI * Rlobe;
+      }
+
+      const tACuts = data.cutsL.map(c => {
+        const arr = [...c].reverse();
+        if (arr[arr.length - 1].u <= 0.005) {
+          const ext = safeOvershoot(arr[arr.length - 1].v);
+          if (ext > 0) arr.push({ u: -ext, v: arr[arr.length - 1].v });
+        }
+        const pts = arr.map(p => uvToScreen(p.u, p.v, cx, topY, S));
+        return { pts, d: ptsToD(pts, false), len: polylineLength(pts) };
+      });
+      const tBCuts = data.cutsR.map(c => {
+        const arr = [...c].reverse();
+        if (arr[arr.length - 1].v <= 0.005) {
+          const ext = safeOvershoot(arr[arr.length - 1].u);
+          if (ext > 0) arr.push({ u: arr[arr.length - 1].u, v: -ext });
+        }
+        const pts = arr.map(p => uvToScreen(p.u, p.v, cx, topY, S));
+        return { pts, d: ptsToD(pts, false), len: polylineLength(pts) };
+      });
+
+      const { defs, orderedRegions, totalCells } = buildClosedRegions(data, cx, topY, S, colLeftLobe, colRightLobe, leftLobeIsOuter, uid);
+
+      const p = Math.max(0, Math.min(100, state.animProgress));
+      const showOverlay = document.getElementById('chkShowCutOverlay').checked;
+      const showWeaveNums = document.getElementById('chkShowWeaveNums').checked;
+      const lineOp = (p >= 64 && !showOverlay) ? 0.08 : 1;
+
+      const p1a = Math.max(0, Math.min(1, p / 12));
+      const p1b = Math.max(0, Math.min(1, (p - 12) / 16));
+      const p2a = Math.max(0, Math.min(1, (p - 28) / 12));
+      const p2b = Math.max(0, Math.min(1, (p - 40) / 16));
+      const isStage3 = (p >= 56 && p < 64);
+      const p4  = Math.max(0, Math.min(1, (p - 64) / 36));
+
+      let coloredLayer = '', linesLayer = '', tipLayer = '', confirmLayer = '', badgeLayer = '', caption = '';
+
+      function renderSequentialCuts(cuts, prog, strokeCol) {
+        if (prog <= 0) return;
+        const totalC = cuts.length;
+        for (let k = 0; k < totalC; k++) {
+          const c = cuts[k];
+          const segP = Math.max(0, Math.min(1, prog * totalC - k));
+          if (segP <= 0) continue;
+          const off = (c.len * (1 - segP)).toFixed(2);
+          linesLayer += `<path d="${c.d}" fill="none" stroke="${strokeCol}" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="${c.len.toFixed(2)}" stroke-dashoffset="${off}" opacity="${lineOp}" />`;
+          const startPt = c.pts[0];
+          if (prog < 1) {
+            tipLayer += `<circle cx="${startPt.x.toFixed(1)}" cy="${startPt.y.toFixed(1)}" r="2.8" fill="${strokeCol}" opacity="0.7" />`;
+          }
+          if (segP > 0 && segP < 1) {
+            const tip = pointAlongPolyline(c.pts, segP);
+            tipLayer += `<circle cx="${tip.x.toFixed(1)}" cy="${tip.y.toFixed(1)}" r="5" fill="${strokeCol}" stroke="#ffffff" stroke-width="2" />`;
+          }
+        }
+      }
+
+      if (p1a > 0) {
+        const off = (tAOutlineLen * (1 - p1a)).toFixed(2);
+        linesLayer += `<path d="${tAOutlineD}" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="${tAOutlineLen.toFixed(2)}" stroke-dashoffset="${off}" opacity="${lineOp}" />`;
+      }
+      renderSequentialCuts(tACuts, p1b, '#2563eb');
+
+      if (p2a > 0) {
+        const off = (tBOutlineLen * (1 - p2a)).toFixed(2);
+        linesLayer += `<path d="${tBOutlineD}" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="${tBOutlineLen.toFixed(2)}" stroke-dashoffset="${off}" opacity="${lineOp}" />`;
+      }
+      renderSequentialCuts(tBCuts, p2b, '#dc2626');
+
+      if (p < 12) {
+        caption = `① 剪裁紙片 A 外框（藍線）：沿半圓與正方形外圍剪下（${Math.round(p1a * 100)}%）`;
+      } else if (p < 28) {
+        caption = `② 紙片 A 切線（藍線）：由正方形底邊 → 往半圓方向依序剪裁（${Math.round(p1b * 100)}%）`;
+      } else if (p < 40) {
+        caption = `③ 剪裁紙片 B 外框（紅線）：完成紙片 A 後，再剪紙片 B 外框（${Math.round(p2a * 100)}%）`;
+      } else if (p < 56) {
+        caption = `④ 紙片 B 切線（紅線）：由正方形底邊 → 往半圓方向依序剪裁（${Math.round(p2b * 100)}%）`;
+      } else if (isStage3) {
+        caption = `⑤ 確認圖案輪廓完整性：藍紅雙模線條已完整勾勒中央主體！`;
+        const glyphD = data.groups.map(g => ptsToD(g.outerUV.map(pt => uvToScreen(pt.u, pt.v, cx, topY, S)), true)).join(' ');
+        confirmLayer += `<path d="${glyphD}" fill="rgba(245,158,11,0.18)" stroke="#f59e0b" class="confirm-pulse" />`;
+      } else {
+        const totalR = orderedRegions.length;
+        const exactPos = p4 * totalR;
+        const activeIdx = Math.min(totalR - 1, Math.floor(exactPos));
+        const orderLabel = state.colorOrder === 'lr' ? '由左至右' : (state.colorOrder === 'rl' ? '由右至左' : '由上往下');
+
+        for (let k = 0; k < totalR; k++) {
+          const r = orderedRegions[k];
+          if (k < Math.floor(exactPos)) {
+            coloredLayer += r.render(1, false);
+            if (!r.isLobe && showWeaveNums) {
+              badgeLayer += `<g pointer-events="none"><circle cx="${r.cx.toFixed(1)}" cy="${r.cy.toFixed(1)}" r="8.2" fill="rgba(15,23,42,0.8)" stroke="#ffffff" stroke-width="1.3"/><text x="${r.cx.toFixed(1)}" y="${(r.cy + 3.2).toFixed(1)}" text-anchor="middle" font-size="9.2" font-weight="800" fill="#ffffff">${r.weaveNum}</text></g>`;
+            }
+          } else if (k === activeIdx && p4 < 1) {
+            const sub = Math.max(0.18, exactPos - Math.floor(exactPos));
+            coloredLayer += r.render(sub.toFixed(2), true);
+            if (!r.isLobe && showWeaveNums) {
+              badgeLayer += `<g pointer-events="none"><circle cx="${r.cx.toFixed(1)}" cy="${r.cy.toFixed(1)}" r="9.4" fill="#f59e0b" stroke="#ffffff" stroke-width="1.8"/><text x="${r.cx.toFixed(1)}" y="${(r.cy + 3.4).toFixed(1)}" text-anchor="middle" font-size="9.8" font-weight="900" fill="#ffffff">${r.weaveNum}</text></g>`;
+            }
+          }
+        }
+        if (p >= 99.8) {
+          caption = `⑥ 真實編織順序（${orderLabel}）：第 1 格（最上方）至第 ${totalCells} 格（最下方）著色完成 ✓`;
+        } else {
+          const cur = orderedRegions[activeIdx];
+          caption = cur.isLobe
+            ? `⑥ 逐區封閉著色（${orderLabel}）：手拿區 — ${cur.label}（${cur.owner}）`
+            : `⑥ 逐區封閉著色（${orderLabel}）：第 ${cur.weaveNum}/${totalCells} 格 — ${cur.label}（${cur.owner}）`;
+        }
+      }
+
+      const svg = `<svg id="theaterSvg" viewBox="0 0 340 320" class="w-full h-full drop-shadow-sm" xmlns="http://www.w3.org/2000/svg">
+        <defs>${defs}</defs>
+        ${coloredLayer}
+        ${linesLayer}
+        ${tipLayer}
+        ${confirmLayer}
+        ${badgeLayer}
+      </svg>`;
+      return { svg, caption, totalRegions: orderedRegions.length };
+    }
+
+    function renderTheater() {
+      const res = buildTheaterSVG();
+      document.getElementById('theaterSvgWrap').innerHTML = res.svg;
+      document.getElementById('theaterCaption').textContent = res.caption;
+      document.getElementById('theaterScrubber').value = state.animProgress;
+      document.getElementById('theaterPctBadge').textContent = `${Math.round(state.animProgress)}%`;
+      document.getElementById('btnPlayPause').textContent = state.animPlaying ? '⏸ 暫停' : '▶ 播放';
+
+      const p = state.animProgress;
+      const activePh = p < 12 ? 1 : (p < 28 ? 2 : (p < 40 ? 3 : (p < 56 ? 4 : (p < 64 ? 5 : 6))));
+      [1, 2, 3, 4, 5, 6].forEach(i => {
+        const el = document.getElementById(`ph${i}`);
+        el.className = (i === activePh)
+          ? 'py-1 rounded-md border border-rose-600 bg-rose-600 text-white transition truncate'
+          : 'py-1 rounded-md border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100 transition truncate';
+      });
+    }
+    window.renderTheater = renderTheater;
+
+    function animLoop(ts) {
+      if (!state.animPlaying) return;
+      if (!lastAnimTs) lastAnimTs = ts;
+      const dt = (ts - lastAnimTs) / 1000;
+      lastAnimTs = ts;
+      state.animProgress = Math.min(100, state.animProgress + dt * 11 * state.animSpeed);
+      renderTheater();
+      if (state.animProgress >= 100) {
+        state.animPlaying = false;
+        renderTheater();
+        return;
+      }
+      animRaf = requestAnimationFrame(animLoop);
+    }
+
+    window.togglePlay = () => {
+      if (state.animPlaying) {
+        state.animPlaying = false;
+        if (animRaf) cancelAnimationFrame(animRaf);
+      } else {
+        if (state.animProgress >= 99.5) state.animProgress = 0;
+        state.animPlaying = true;
+        lastAnimTs = 0;
+        animRaf = requestAnimationFrame(animLoop);
+      }
+      renderTheater();
+    };
+    window.replayTheater = () => {
+      state.animProgress = 0;
+      state.animPlaying = true;
+      lastAnimTs = 0;
+      if (animRaf) cancelAnimationFrame(animRaf);
+      animRaf = requestAnimationFrame(animLoop);
+      renderTheater();
+    };
+    window.onScrubberInput = (v) => {
+      state.animPlaying = false;
+      if (animRaf) cancelAnimationFrame(animRaf);
+      state.animProgress = parseFloat(v);
+      renderTheater();
+    };
+    window.jumpPhase = (pct) => {
+      state.animPlaying = false;
+      if (animRaf) cancelAnimationFrame(animRaf);
+      state.animProgress = pct;
+      renderTheater();
+    };
+    window.stepTheater = (dir) => {
+      state.animPlaying = false;
+      if (animRaf) cancelAnimationFrame(animRaf);
+      const res = buildTheaterSVG();
+      const totalR = Math.max(1, res.totalRegions);
+      const stops = [0, 12, 28, 40, 56, 60, 64];
+      for (let k = 1; k <= totalR; k++) stops.push(64 + (36 * k) / totalR);
+      const p = state.animProgress;
+      if (dir > 0) {
+        const next = stops.find(s => s > p + 0.3);
+        state.animProgress = next !== undefined ? next : 100;
+      } else {
+        let prev = 0;
+        for (const s of stops) if (s < p - 0.3) prev = s;
+        state.animProgress = prev;
+      }
+      renderTheater();
+    };
+    window.setColorOrder = (o) => { state.colorOrder = o; syncUI(); renderTheater(); };
+    window.setSpeed = (s) => { state.animSpeed = s; syncUI(); };
+
+    window.downloadTheaterPNG = () => {
+      const svgEl = document.getElementById('theaterSvg');
+      if (!svgEl) return;
+      const svgStr = new XMLSerializer().serializeToString(svgEl);
+      const img = new Image();
+      const url = URL.createObjectURL(new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' }));
+      img.onload = () => {
+        const c = document.createElement('canvas'); c.width = 1020; c.height = 960;
+        const ctx = c.getContext('2d');
+        ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, c.width, c.height);
+        ctx.drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        c.toBlob(b => {
+          const tag = (state.activePresetTitle || 'heart').replace(/[^\w\u4e00-\u9fff]+/g, '_').slice(0, 24);
+          if (b) downloadBlob(b, `${tag}.png`);
+          showToast('已下載高解析成品 PNG');
+        }, 'image/png');
+      };
+      img.src = url;
+    };
+
+    // =========================================================================
+    // 7. DIE-CUT TEMPLATE SVG BUILDER & CONTROL-POINT CANVAS RENDERER
+    // =========================================================================
+    function getShortLabel() {
+      const m = {
+        diecut_pi: 'π', diecut_sigma: 'Σ', diecut_clover: '幸運草', diecut_danish: '丹麥心',
+        pub_heart2: '2×2愛心', pub_star2: '2×2星星', pub_heart3: '3×3愛心', pub_tree3: '聖誕樹',
+        pub_angel3: '3×3天使', pub_star3: '3×3星變', pub_hex4: '六角星', pub_nine4: '4×4九心'
+      };
+      return m[state.activePresetKey] || '刀模';
+    }
+
+    function buildTemplateSVG(which, forLaser = false) {
+      const S = state.sizeMM, R = S / 2;
+      const sw = (forLaser && state.autoLaser) ? '0.1mm' : '0.45';
+      const pad = 4;
+      const sheet = (which === 'A') ? computed.sheet1 : computed.sheet2;
+      const val   = (which === 'A') ? computed.val1   : computed.val2;
+      if (!sheet) return { svg: '', group: '', w: 100, h: 100, extraTop: 0, extraSide: 0 };
+
+      const hasBumps = Boolean(computed.front && computed.front.outerBumps);
+      const rB = (computed.front ? (computed.front.bumpR ?? 0.125) : 0.125) * S;
+      const rxB = 0.125 * S;
+
+      let inner = '';
+      if (state.structMode === 'single') {
+        const extraSide = hasBumps ? (rB + 1) : 0;
+        const vbW = S + pad * 2 + extraSide * 2, vbH = 1.5 * S + pad * 2;
+        let outerD;
+        if (hasBumps && which === 'A') {
+          outerD = `M 0 0 A ${R} ${R} 0 0 1 ${S} 0 A ${rB} ${rxB} 0 0 1 ${S} ${0.25 * S} L ${S} ${0.50 * S} A ${rB} ${rxB} 0 0 1 ${S} ${0.75 * S} L ${S} ${S} L 0 ${S} Z`;
+        } else if (hasBumps && which === 'B') {
+          outerD = `M 0 0 A ${R} ${R} 0 0 1 ${S} 0 L ${S} ${S} L 0 ${S} L 0 ${0.75 * S} A ${rB} ${rxB} 0 0 1 0 ${0.50 * S} L 0 ${0.25 * S} A ${rB} ${rxB} 0 0 1 0 0 Z`;
+        } else {
+          outerD = `M 0 0 A ${R} ${R} 0 0 1 ${S} 0 L ${S} ${S} L 0 ${S} Z`;
+        }
+        inner += `<path d="${outerD}" fill="none" stroke="#000000" stroke-width="${sw}" />`;
+        if (!forLaser) {
+          inner += `<line x1="0" y1="0" x2="${S}" y2="0" stroke="#cbd5e1" stroke-width="0.35" stroke-dasharray="2,2" />`;
+        }
+        for (const c of sheet.cuts) inner += `<path d="${c.map((p, i) => `${i === 0 ? 'M' : 'L'}${(p.x * S).toFixed(2)},${(p.y * S).toFixed(2)}`).join(' ')}" fill="none" stroke="#FF0000" stroke-width="${sw}" />`;
+        for (const h of sheet.holes) inner += `<path d="${h.map((p, i) => `${i === 0 ? 'M' : 'L'}${(p.x * S).toFixed(2)},${(p.y * S).toFixed(2)}`).join(' ')} Z" fill="none" stroke="#FF0000" stroke-width="${sw}" />`;
+        if (!forLaser && val && val.points.length) {
+          for (const pt of val.points) inner += `<g class="intersect-pulse"><circle cx="${(pt.x * S).toFixed(2)}" cy="${(pt.y * S).toFixed(2)}" r="3.2" fill="rgba(239,68,68,0.22)" stroke="#ef4444" stroke-width="0.9"/><text x="${(pt.x * S).toFixed(2)}" y="${(pt.y * S + 1.6).toFixed(2)}" text-anchor="middle" font-size="4.8" font-weight="bold" fill="#dc2626">✕</text></g>`;
+        }
+        return { w: vbW, h: vbH, extraTop: 0, extraSide, group: inner, svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${vbW}mm" height="${vbH}mm" viewBox="${-pad - extraSide} ${-R - pad} ${vbW} ${vbH}">${inner}</svg>` };
+      }
+
+      const extraTop = hasBumps ? (rB + 1) : 0;
+      const vbW = 3 * S + pad * 2, vbH = S + pad * 2 + extraTop;
+      const outerD = hasBumps
+        ? `M 0 0 A ${rxB} ${rB} 0 0 1 ${0.25 * S} 0 L ${0.50 * S} 0 A ${rxB} ${rB} 0 0 1 ${0.75 * S} 0 L ${1.25 * S} 0 A ${rxB} ${rB} 0 0 1 ${1.50 * S} 0 L ${1.75 * S} 0 A ${rxB} ${rB} 0 0 1 ${2 * S} 0 A ${R} ${R} 0 0 1 ${2 * S} ${S} L 0 ${S} A ${R} ${R} 0 0 1 0 0 Z`
+        : `M 0 0 L ${2 * S} 0 A ${R} ${R} 0 0 1 ${2 * S} ${S} L 0 ${S} A ${R} ${R} 0 0 1 0 0 Z`;
+      inner += `<path d="${outerD}" fill="none" stroke="#000000" stroke-width="${sw}" />`;
+      inner += `<line x1="${S}" y1="0" x2="${S}" y2="${S}" stroke="#0000FF" stroke-width="${sw}" stroke-dasharray="2.5,2" />`;
+      if (!forLaser) {
+        inner += `<line x1="0" y1="0" x2="0" y2="${S}" stroke="#cbd5e1" stroke-width="0.35" stroke-dasharray="2,2" />`;
+        inner += `<line x1="${2 * S}" y1="0" x2="${2 * S}" y2="${S}" stroke="#cbd5e1" stroke-width="0.35" stroke-dasharray="2,2" />`;
+      }
+      for (const c of sheet.cuts) inner += `<path d="${c.map((p, i) => `${i === 0 ? 'M' : 'L'}${(p.x * S).toFixed(2)},${(p.y * S).toFixed(2)}`).join(' ')}" fill="none" stroke="#FF0000" stroke-width="${sw}" />`;
+      for (const h of sheet.holes) inner += `<path d="${h.map((p, i) => `${i === 0 ? 'M' : 'L'}${(p.x * S).toFixed(2)},${(p.y * S).toFixed(2)}`).join(' ')} Z" fill="none" stroke="#FF0000" stroke-width="${sw}" />`;
+      if (!forLaser) {
+        const lbl = getShortLabel();
+        let leftLbl  = (which === 'A') ? `正面左「${lbl}」` : `背面左「${lbl}」`;
+        let rightLbl = (which === 'A') ? `背面右「${lbl}」` : `正面右「${lbl}」`;
+        if (state.mirrorPrint) { const tmp = leftLbl; leftLbl = rightLbl; rightLbl = tmp; }
+        inner += `<text x="${-R * 0.48}" y="${R + 1.5}" text-anchor="middle" font-size="3.6" font-weight="bold" fill="#64748b">${leftLbl}</text>`;
+        inner += `<text x="${2 * S + R * 0.48}" y="${R + 1.5}" text-anchor="middle" font-size="3.6" font-weight="bold" fill="#64748b">${rightLbl}</text>`;
+        if (val && val.points.length) {
+          for (const pt of val.points) inner += `<g class="intersect-pulse"><circle cx="${(pt.x * S).toFixed(2)}" cy="${(pt.y * S).toFixed(2)}" r="3.4" fill="rgba(239,68,68,0.22)" stroke="#ef4444" stroke-width="0.9"/><text x="${(pt.x * S).toFixed(2)}" y="${(pt.y * S + 1.6).toFixed(2)}" text-anchor="middle" font-size="5" font-weight="bold" fill="#dc2626">✕</text></g>`;
+        }
+      }
+      return { w: vbW, h: vbH, extraTop, extraSide: 0, group: inner, svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${vbW}mm" height="${vbH}mm" viewBox="${-R - pad} ${-pad - extraTop} ${vbW} ${vbH}">${inner}</svg>` };
+    }
+
+    function renderTopology() {
+      const data = computed.front;
+      if (!data) return;
+
+      document.getElementById('statGrid').textContent = `${state.gridMode}×${state.gridMode}`;
+      document.getElementById('statHandles').textContent = data.anchorHandles.length;
+      const preset = PRESET_DEFS[state.activePresetKey];
+      document.getElementById('ctrlHintText').textContent = preset ? preset.hint : '拖曳畫布上的綠色控制點即可即時調整。';
+      document.getElementById('rayWarnBox').classList.toggle('hidden', !data.anyRayBlocked);
+
+      const totalErr = (computed.val1 ? computed.val1.count : 0) + (computed.val2 ? computed.val2.count : 0);
+      const vb = document.getElementById('validationBadge');
+      const btnFix = document.getElementById('btnAutoFix');
+      if (totalErr === 0) {
+        vb.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200';
+        vb.textContent = '✅ 0 處同片刀痕交錯（可安全剪裁）';
+        btnFix.classList.add('hidden');
+      } else {
+        vb.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-rose-50 text-rose-700 border border-rose-300';
+        vb.textContent = `⚠️ 發現 ${totalErr} 處同片刀痕交錯（不可剪裁）`;
+        btnFix.classList.remove('hidden');
+      }
+
+      const svg = document.getElementById('topoSvg');
+      const parts = [];
+      const T = uvToMask(0, 0), R = uvToMask(1, 0), B = uvToMask(1, 1), L = uvToMask(0, 1);
+      parts.push(`<polygon points="${T.x},${T.y} ${R.x},${R.y} ${B.x},${B.y} ${L.x},${L.y}" fill="none" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="5 4" />`);
+      parts.push(`<line x1="${MCX}" y1="${T.y}" x2="${MCX}" y2="${B.y}" stroke="${snapGlowActive ? '#06b6d4' : '#94a3b8'}" stroke-width="${snapGlowActive ? 2.6 : 1.1}" stroke-dasharray="6 4" opacity="${snapGlowActive ? 1 : 0.65}" />`);
+      parts.push(`<path d="${data.finalPathD}" fill="rgba(59,130,246,0.16)" stroke="#0f172a" stroke-width="1.2" fill-rule="evenodd" />`);
+      parts.push(`<path d="${data.origPathD}" fill="#1e293b" fill-rule="evenodd" opacity="0.78" />`);
+
+      for (const c of data.cutsL) {
+        const d = c.map((pt, i) => { const m = uvToMask(pt.u, pt.v); return `${i === 0 ? 'M' : 'L'}${m.x.toFixed(1)},${m.y.toFixed(1)}`; }).join(' ');
+        parts.push(`<path d="${d}" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9" />`);
+      }
+      for (const c of data.cutsR) {
+        const d = c.map((pt, i) => { const m = uvToMask(pt.u, pt.v); return `${i === 0 ? 'M' : 'L'}${m.x.toFixed(1)},${m.y.toFixed(1)}`; }).join(' ');
+        parts.push(`<path d="${d}" fill="none" stroke="#e11d48" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.9" />`);
+      }
+      for (const ah of data.anchorHandles) {
+        const m = uvToMask(ah.u, ah.v);
+        parts.push(`<g data-anchor="${ah.key}" data-gidx="${ah.groupIdx}" class="handle-grab"><circle cx="${m.x.toFixed(1)}" cy="${m.y.toFixed(1)}" r="9" fill="#059669" stroke="#ffffff" stroke-width="2.2" /><text x="${m.x.toFixed(1)}" y="${(m.y + 3.2).toFixed(1)}" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#ffffff" pointer-events="none">${ah.label}</text></g>`);
+      }
+      svg.innerHTML = parts.join('');
+    }
+
+    function renderTemplates() {
+      const tA = buildTemplateSVG('A', false), tB = buildTemplateSVG('B', false);
+      const boxA = document.getElementById('svgBoxA'), boxB = document.getElementById('svgBoxB');
+      boxA.innerHTML = tA.svg; boxB.innerHTML = tB.svg;
+      [boxA, boxB].forEach(b => {
+        const s = b.querySelector('svg');
+        if (s) { s.style.width = '100%'; s.style.height = 'auto'; s.style.maxHeight = '210px'; }
+      });
+      document.getElementById('swatchA').style.backgroundColor = state.colorA;
+      document.getElementById('swatchB').style.backgroundColor = state.colorB;
+
+      const lbl = getShortLabel();
+      const role1 = !state.swapOrder ? '外層' : '內層';
+      const role2 = state.swapOrder  ? '外層' : '內層';
+
+      document.getElementById('sheet1Title').textContent = state.structMode === 'single'
+        ? `紙片 1（${role1}）— 左半圓「${lbl}」`
+        : `紙片 1（${role1}）— 左：正「${lbl}」／右：背「${lbl}」`;
+      document.getElementById('sheet2Title').textContent = state.structMode === 'single'
+        ? `紙片 2（${role2}）— 右半圓「${lbl}」`
+        : `紙片 2（${role2}）— 左：背「${lbl}」／右：正「${lbl}」`;
+
+      const c1 = computed.val1 ? computed.val1.count : 0, c2 = computed.val2 ? computed.val2.count : 0;
+      const s1 = document.getElementById('sheet1Status'), s2 = document.getElementById('sheet2Status');
+      s1.textContent = c1 === 0 ? '0 交錯 ✓' : `${c1} 處交錯 ✕`;
+      s1.className = c1 === 0 ? 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700' : 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-700';
+      s2.textContent = c2 === 0 ? '0 交錯 ✓' : `${c2} 處交錯 ✕`;
+      s2.className = c2 === 0 ? 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700' : 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-700';
+    }
+
+    let rafId = null;
+    function recomputeAll() {
+      if (rafId) cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => {
+        computed.front  = buildFaceGeometry(state.front);
+        computed.sheet1 = buildSheetGeometry('A');
+        computed.sheet2 = buildSheetGeometry('B');
+        computed.val1   = validateSheetGeometry(computed.sheet1);
+        computed.val2   = validateSheetGeometry(computed.sheet2);
+        renderTheater();
+        renderTopology();
+        renderTemplates();
+      });
+    }
+
+    // =========================================================================
+    // 8. POINTER DRAGGING ON CONTROL-POINT CANVAS (ALL 12 DIE-CUTS)
+    // =========================================================================
+    const topoSvg = document.getElementById('topoSvg');
+    function getSvgPt(e) {
+      const pt = topoSvg.createSVGPoint();
+      pt.x = e.clientX; pt.y = e.clientY;
+      const ctm = topoSvg.getScreenCTM();
+      if (!ctm) return { x: MCX, y: MCY };
+      const sp = pt.matrixTransform(ctm.inverse());
+      return { x: clamp(sp.x, 8, MRES - 8), y: clamp(sp.y, 8, MRES - 8) };
+    }
+
+    function pushHistory(face) {
+      face.history.push(JSON.stringify({
+        scalePct: face.scalePct,
+        customAnchors: face.customAnchors,
+        ctrlParams: face.ctrlParams
+      }));
+      if (face.history.length > 25) face.history.shift();
+    }
+
+    function applyAnalyticalControlDrag(face, key, uv) {
+      const kind = face.diecutKind;
+      const cp = face.ctrlParams;
+      const scale = face.scalePct / 100;
+      const diag = clamp((uv.u + uv.v) * 0.5, 0.08, 0.92);
+      const { dx, dy } = uvToDXDY(uv.u, uv.v);
+
+      snapGlowActive = state.snapToCenter && Math.abs(uv.u - uv.v) < 0.04;
+
+      if (kind === 'danish') {
+        if (key === 'T') cp.margin = clamp(0.5 - (0.5 - diag) / scale, 0.16, 0.36);
+        else if (key === 'B') cp.margin = clamp(0.5 - (diag - 0.5) / scale, 0.16, 0.36);
+      } else if (kind === 'heart2') {
+        const curT = cp.t ?? 0.40, curB = cp.b ?? 0.75;
+        if (key === 'T') cp.t = clamp(diag, 0.16, curB - 0.18);
+        else if (key === 'B') cp.b = clamp(diag, curT + 0.18, 0.88);
+      } else if (kind === 'heart3') {
+        const curV0 = cp.v0 ?? (1 / 3), curV1 = cp.v1 ?? (2 / 3);
+        if (key === 'T') cp.v0 = clamp(diag, 0.16, curV1 - 0.18);
+        else if (key === 'B') cp.v1 = clamp(diag, curV0 + 0.18, 0.86);
+      } else if (kind === 'clover') {
+        if (key === 'T') cp.halfBand = clamp((0.5 - diag) / scale, 0.16, 0.34);
+        else if (key === 'A') {
+          const v0 = 0.5 - clamp((cp.halfBand ?? 0.25) * scale, 0.16, 0.34);
+          cp.archR = clamp((v0 - uv.v) / scale, 0.06, Math.min(v0 - 0.03, (cp.halfBand ?? 0.25) * 0.5));
+        }
+      } else if (kind === 'star2') {
+        const rad = Math.hypot(dx, dy);
+        if (key === 'T') cp.rOut = clamp(rad / scale, 0.20, 0.46);
+        else if (key === 'Q') cp.rIn = clamp(rad / scale, 0.09, (cp.rOut ?? 0.40) * 0.70);
+      } else if (kind === 'hex4') {
+        const rad = Math.hypot(dx, dy);
+        if (key === 'T') cp.rOut = clamp(rad / scale, 0.22, 0.47);
+        else if (key === 'Q') cp.rInRatio = clamp(rad / ((cp.rOut ?? 0.44) * scale), 0.38, 0.75);
+        else if (key === 'M') cp.margin = clamp(diag, 0.06, 0.20);
+      } else if (kind === 'tree3') {
+        if (key === 'T') cp.sy = clamp((-dy / 0.74) / scale, 0.68, 1.15);
+        else if (key === 'B') cp.sy = clamp((dy / 0.66) / scale, 0.68, 1.15);
+        else if (key === 'R') cp.sx = clamp((dx / 0.425) / scale, 0.68, 1.15);
+      } else if (kind === 'angel3') {
+        if (key === 'T') cp.sy = clamp((-dy / 0.56) / scale, 0.70, 1.20);
+        else if (key === 'B') cp.sy = clamp((dy / 0.56) / scale, 0.70, 1.20);
+        else if (key === 'R') cp.sx = clamp((dx / 0.49) / scale, 0.70, 1.16);
+      } else if (kind === 'star3') {
+        const unSc = (val) => 0.5 + (val - 0.5) / scale;
+        if (key === 'T') cp.p0 = clamp(unSc(diag), 0.13, 0.31);
+        else if (key === 'R') {
+          cp.p1u = clamp(unSc(uv.u), 0.58, 0.85);
+          cp.p1v = clamp(unSc(uv.v), 0.06, 0.28);
+        } else if (key === 'B') {
+          cp.p2u = clamp(unSc(uv.u), 0.72, 0.94);
+          cp.p2v = clamp(unSc(uv.v), 0.44, 0.70);
+        }
+      } else if (kind === 'nine4') {
+        if (key === 'A') cp.archR = clamp((0.25 - uv.v) / scale, 0.065, 0.145);
+      }
+    }
+
+    topoSvg.addEventListener('pointerdown', (e) => {
+      const anchorEl = e.target.closest('[data-anchor]');
+      if (!anchorEl) return;
+      e.preventDefault();
+      topoSvg.setPointerCapture(e.pointerId);
+      pushHistory(state.front);
+      dragOp = {
+        kind: 'anchor',
+        key: anchorEl.getAttribute('data-anchor'),
+        gIdx: parseInt(anchorEl.getAttribute('data-gidx'), 10)
+      };
+    });
+
+    topoSvg.addEventListener('pointermove', (e) => {
+      if (!dragOp) return;
+      e.preventDefault();
+      const f = state.front, d = computed.front, pt = getSvgPt(e);
+      const uv = maskToUV(pt.x, pt.y);
+      if (f.sourceType === 'diecut') {
+        applyAnalyticalControlDrag(f, dragOp.key, uv);
+        recomputeAll();
+      } else if (d && d.groups[dragOp.gIdx]) {
+        const proj = projectOntoContourUV(d.groups[dragOp.gIdx].outerUV, uv.u, uv.v, state.snapToCenter);
+        snapGlowActive = proj.snapped;
+        f.customAnchors[dragOp.key] = { u: proj.u, v: proj.v };
+        recomputeAll();
+      }
+    });
+
+    topoSvg.addEventListener('pointerup', () => {
+      if (!dragOp) return;
+      snapGlowActive = false;
+      dragOp = null;
+      renderTopology();
+    });
+
+    // =========================================================================
+    // 9. UI SYNCHRONIZATION, PRESETS & EXPORTS
+    // =========================================================================
+    function syncUI() {
+      const sMap = { single: 'btnStructSingle', 'double-same': 'btnStructSame' };
+      Object.entries(sMap).forEach(([k, id]) => {
+        document.getElementById(id).className = state.structMode === k
+          ? 'py-1.5 px-2 text-xs font-bold rounded-xl border border-rose-600 bg-rose-600 text-white shadow-sm transition'
+          : 'py-1.5 px-2 text-xs font-bold rounded-xl border border-slate-200 bg-white text-slate-700 hover:border-rose-400 transition';
+      });
+
+      const oMap = { tb: 'btnOrderTB', lr: 'btnOrderLR', rl: 'btnOrderRL' };
+      Object.entries(oMap).forEach(([k, id]) => {
+        document.getElementById(id).className = state.colorOrder === k
+          ? 'py-1.5 px-1 text-xs font-bold rounded-lg bg-white text-rose-600 shadow-sm transition'
+          : 'py-1.5 px-1 text-xs font-bold rounded-lg text-slate-600 hover:text-slate-900 transition';
+      });
+      document.querySelectorAll('.spd-btn').forEach(b => {
+        const active = parseFloat(b.getAttribute('data-spd')) === state.animSpeed;
+        b.className = active
+          ? 'spd-btn px-2.5 py-0.5 rounded-md font-mono font-bold border border-rose-600 bg-rose-600 text-white'
+          : 'spd-btn px-2.5 py-0.5 rounded-md font-mono font-bold border border-slate-200 bg-white text-slate-600';
+      });
+
+      // Highlight active preset in top bar & sidebar
+      document.querySelectorAll('.preset-top-btn').forEach(btn => {
+        const isAct = btn.getAttribute('data-preset') === state.activePresetKey;
+        btn.classList.toggle('ring-2', isAct);
+        btn.classList.toggle('ring-slate-900', isAct);
+        btn.classList.toggle('ring-offset-1', isAct);
+      });
+      document.querySelectorAll('.preset-card-btn').forEach(btn => {
+        const isAct = btn.getAttribute('data-preset-card') === state.activePresetKey;
+        btn.classList.toggle('ring-2', isAct);
+        btn.classList.toggle('ring-rose-600', isAct);
+      });
+
+      document.getElementById('activePresetBadge').textContent = state.activePresetTitle;
+      document.getElementById('sidebarGridBadge').textContent = `${state.gridMode}×${state.gridMode}`;
+
+      const f = state.front;
+      const scEl = document.getElementById('sliderScale');
+      scEl.min = f.scaleMin;
+      scEl.max = f.scaleMax;
+      scEl.value = f.scalePct;
+      document.getElementById('valScale').textContent = `${f.scalePct}%`;
+
+      document.getElementById('colorA').value = state.colorA;
+      document.getElementById('colorB').value = state.colorB;
+      document.getElementById('sliderSizeMM').value = state.sizeMM;
+      document.getElementById('valSizeMM').textContent = `${state.sizeMM} mm`;
+      document.getElementById('sliderFoldBuf').value = state.foldBufPct;
+      document.getElementById('valFoldBuf').textContent = `${state.foldBufPct}%`;
+      document.getElementById('sliderOvershootMM').value = state.overshootMM;
+      document.getElementById('valOvershootMM').textContent = `${state.overshootMM.toFixed(1)} mm`;
+      document.getElementById('chkMirrorPrint').checked = state.mirrorPrint;
+      document.getElementById('chkAutoLaser').checked = state.autoLaser;
+
+      const totLen = state.structMode === 'single' ? state.sizeMM : state.sizeMM * 3;
+      const totH   = state.structMode === 'single' ? Math.round(state.sizeMM * 1.5) : state.sizeMM;
+      document.getElementById('physicalSummary').textContent = `${state.structMode === 'single' ? '單層' : '雙層展開'}寬 ${totLen} × 高 ${totH} mm`;
+
+      const snapBtn = document.getElementById('btnSnapCenter');
+      snapBtn.textContent = state.snapToCenter ? '🧲 中軸磁吸：開' : '🧲 中軸磁吸：關';
+      snapBtn.className = state.snapToCenter
+        ? 'px-2.5 py-1 text-[11px] font-bold rounded-lg border border-cyan-600 bg-cyan-600 text-white transition'
+        : 'px-2.5 py-1 text-[11px] font-bold rounded-lg border border-slate-300 bg-white text-slate-600 transition';
+    }
+
+    window.setStructMode = (m) => { state.structMode = m; syncUI(); recomputeAll(); };
+    window.setPalette = (a, b) => { state.colorA = a; state.colorB = b; syncUI(); recomputeAll(); };
+    window.setOvershootMM = (mm) => { state.overshootMM = mm; syncUI(); recomputeAll(); showToast(`已設定剪線延伸：${mm.toFixed(1)} mm`); };
+    window.toggleSwapOrder = () => { state.swapOrder = !state.swapOrder; recomputeAll(); showToast('已反轉外層編織紙片'); };
+    window.toggleSnapCenter = () => { state.snapToCenter = !state.snapToCenter; syncUI(); };
+
+    window.onScaleChange = () => {
+      state.front.scalePct = parseInt(document.getElementById('sliderScale').value, 10);
+      syncUI();
+      recomputeAll();
+    };
+
+    window.onGlobalChange = () => {
+      state.colorA = document.getElementById('colorA').value;
+      state.colorB = document.getElementById('colorB').value;
+      state.sizeMM = parseInt(document.getElementById('sliderSizeMM').value, 10);
+      state.foldBufPct = parseInt(document.getElementById('sliderFoldBuf').value, 10);
+      state.overshootMM = parseFloat(document.getElementById('sliderOvershootMM').value);
+      state.mirrorPrint = document.getElementById('chkMirrorPrint').checked;
+      state.autoLaser = document.getElementById('chkAutoLaser').checked;
+      syncUI();
+      recomputeAll();
+    };
+
+    window.undoEdit = () => {
+      const f = state.front;
+      if (!f.history.length) { showToast('無可復原的紀錄'); return; }
+      Object.assign(f, JSON.parse(f.history.pop()));
+      syncUI();
+      recomputeAll();
+    };
+
+    window.resetCustomEdits = () => {
+      const f = state.front;
+      const p = PRESET_DEFS[state.activePresetKey];
+      if (!p) return;
+      pushHistory(f);
+      f.scalePct = p.scalePct;
+      f.customAnchors = JSON.parse(JSON.stringify(p.customAnchors || {}));
+      f.ctrlParams = JSON.parse(JSON.stringify(p.ctrlParams || {}));
+      syncUI();
+      recomputeAll();
+      showToast('已重設控制點與圖案大小');
+    };
+
+    window.centerSymmetricAnchors = () => {
+      const f = state.front, d = computed.front;
+      if (!d) return;
+      if (f.sourceType === 'diecut') {
+        showToast('⚖️ 此幾何刀模已自動保持左右對稱');
+        return;
+      }
+      pushHistory(f);
+      const a = find2AnchorsUV(d.groups[0].outerUV, d.finalMask, null, null, true);
+      f.customAnchors = { T: { u: a.T.u, v: a.T.v }, B: { u: a.B.u, v: a.B.v } };
+      recomputeAll();
+      showToast('⚖️ 已將控制點置中對齊對稱中軸 (u = v)');
+    };
+
+    window.autoFixIntersections = () => {
+      const p = PRESET_DEFS[state.activePresetKey];
+      if (p) {
+        state.front.scalePct = p.scalePct;
+        state.front.customAnchors = JSON.parse(JSON.stringify(p.customAnchors || {}));
+        state.front.ctrlParams = JSON.parse(JSON.stringify(p.ctrlParams || {}));
+      }
+      if (state.foldBufPct < 8) state.foldBufPct = 8;
+      syncUI();
+      recomputeAll();
+      showToast('🛡️ 已回復安全比例並排除刀痕交錯！');
+    };
+
+    window.applyPreset = (key) => {
+      const p = PRESET_DEFS[key];
+      if (!p) return;
+      state.activePresetKey = key;
+      state.activePresetTitle = p.title;
+      state.gridMode = p.g;
+      state.colorA = p.a;
+      state.colorB = p.b;
+      state.swapOrder = Boolean(p.swap);
+      state.front = createFaceFromPreset(key);
+      syncUI();
+      recomputeAll();
+      showToast(`已載入：${p.title}`);
+    };
+
+    function downloadBlob(blob, filename) {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href = url; a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function executeExportSVG(mode) {
+      const S = state.sizeMM, R = S / 2, pad = 6;
+      const tA = buildTemplateSVG('A', true), tB = buildTemplateSVG('B', true);
+      const exTop = Math.max(tA.extraTop || 0, tB.extraTop || 0);
+      const exSide = Math.max(tA.extraSide || 0, tB.extraSide || 0);
+      let svgStr = '';
+      if (mode === 'A') svgStr = `<?xml version="1.0" encoding="UTF-8"?>\n${tA.svg}`;
+      else if (mode === 'B') svgStr = `<?xml version="1.0" encoding="UTF-8"?>\n${tB.svg}`;
+      else if (state.structMode === 'single') {
+        const W = 2 * S + pad * 3 + exSide * 4, H = 1.5 * S + pad * 2;
+        svgStr = `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="${W}mm" height="${H}mm" viewBox="0 0 ${W} ${H}">\n<g transform="translate(${pad + exSide},${R + pad})">${tA.group}</g>\n<g transform="translate(${pad * 2 + S + exSide * 3},${R + pad})">${tB.group}</g>\n</svg>`;
+      } else {
+        const W = 3 * S + pad * 2, H = 2 * S + pad * 3 + exTop * 2;
+        svgStr = `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="${W}mm" height="${H}mm" viewBox="0 0 ${W} ${H}">\n<g transform="translate(${R + pad},${pad + exTop})">${tA.group}</g>\n<g transform="translate(${R + pad},${pad * 2 + S + exTop * 2})">${tB.group}</g>\n</svg>`;
+      }
+      const tag = (state.activePresetTitle || 'heart').replace(/[^\w\u4e00-\u9fff]+/g, '_').slice(0, 24) || 'heart';
+      downloadBlob(new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' }), `${tag}_${state.gridMode}x${state.gridMode}_${mode}.svg`);
+      showToast(`已匯出雷切向量 SVG（S=${S}mm，剪線延伸 ${state.overshootMM.toFixed(1)}mm）`);
+    }
+
+    window.exportSVG = (mode) => {
+      const totalErr = (computed.val1 ? computed.val1.count : 0) + (computed.val2 ? computed.val2.count : 0);
+      if (totalErr > 0) {
+        pendingExportMode = mode;
+        document.getElementById('exportWarnText').textContent = `目前刀模偵測到 ${totalErr} 處同片刀痕交錯，直接雷切或剪裁會導致紙片斷裂。建議先點擊「先自動修復」再匯出。`;
+        document.getElementById('exportWarnModal').classList.remove('hidden');
+        return;
+      }
+      executeExportSVG(mode);
+    };
+    window.closeExportWarn = () => { document.getElementById('exportWarnModal').classList.add('hidden'); pendingExportMode = null; };
+    window.autoFixAndCloseWarn = () => { closeExportWarn(); window.autoFixIntersections(); };
+    window.confirmForceExport = () => { const m = pendingExportMode || 'both'; closeExportWarn(); executeExportSVG(m); };
+
+    window.exportJSON = () => {
+      const payload = {
+        version: '12款刀模精簡版',
+        activePresetKey: state.activePresetKey,
+        activePresetTitle: state.activePresetTitle,
+        structMode: state.structMode,
+        colorA: state.colorA,
+        colorB: state.colorB,
+        swapOrder: state.swapOrder,
+        sizeMM: state.sizeMM,
+        foldBufPct: state.foldBufPct,
+        overshootMM: state.overshootMM,
+        mirrorPrint: state.mirrorPrint,
+        scalePct: state.front.scalePct,
+        customAnchors: state.front.customAnchors,
+        ctrlParams: state.front.ctrlParams
+      };
+      const tag = (state.activePresetTitle || 'heart').replace(/[^\w\u4e00-\u9fff]+/g, '_').slice(0, 24);
+      downloadBlob(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }), `${tag}_專案.json`);
+      showToast('已儲存 JSON 專案檔');
+    };
+
+    window.importJSON = (e) => {
+      const file = e.target.files[0]; if (!file) return;
+      const r = new FileReader();
+      r.onload = () => {
+        try {
+          const d = JSON.parse(r.result);
+          const key = (d.activePresetKey && PRESET_DEFS[d.activePresetKey]) ? d.activePresetKey : 'diecut_danish';
+          const p = PRESET_DEFS[key];
+          state.activePresetKey = key;
+          state.activePresetTitle = p.title;
+          state.gridMode = p.g;
+          state.structMode = (d.structMode === 'single') ? 'single' : 'double-same';
+          state.colorA = d.colorA || p.a;
+          state.colorB = d.colorB || p.b;
+          state.swapOrder = (typeof d.swapOrder === 'boolean') ? d.swapOrder : p.swap;
+          state.sizeMM = d.sizeMM || 80;
+          state.foldBufPct = d.foldBufPct || 8;
+          state.overshootMM = (typeof d.overshootMM === 'number') ? d.overshootMM : 2.0;
+          state.mirrorPrint = Boolean(d.mirrorPrint);
+          state.front = createFaceFromPreset(key);
+          if (typeof d.scalePct === 'number') state.front.scalePct = clamp(d.scalePct, p.scaleMin, p.scaleMax);
+          if (d.customAnchors) state.front.customAnchors = d.customAnchors;
+          if (d.ctrlParams) state.front.ctrlParams = Object.assign(state.front.ctrlParams, d.ctrlParams);
+          syncUI();
+          recomputeAll();
+          showToast(`已載入 JSON 專案：${p.title}`);
+        } catch {
+          showToast('JSON 格式錯誤');
+        }
+      };
+      r.readAsText(file);
+    };
+
+    // Init
+    syncUI();
+    recomputeAll();
+  })();
+  </script>
+
+</body></html>
